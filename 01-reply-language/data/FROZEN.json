@@ -1,0 +1,15 @@
+{
+ "frozen_at": "2026-12-01T04:03:53Z",
+ "sha256": {
+  "PROTOCOL.md": "19c94c4aeaff672d7b86d2c2d47f676303b7dcebd4f3b09aafeff2dadb588552",
+  "data/cases.json": "24972232f914a5178ac6c495c3b7f6c222a3763321a211caca09ae4db733428b",
+  "data/help_center.json": "1c68af5f92563b87632d5593542125d17fc861243a6cc44044a3895ac1c0458c",
+  "data/detector_heldout.json": "23b98110da675b5707b55a236227ed7a1846ee6b70944efefd397269b118fb5e",
+  "python/detect.py": "1c99ee223902c6ccd5848d3af5873747788c93e6f82bc39b0a05b8ee1eb45ebc",
+  "python/prompts.py": "ffc79365149d36db2fed6af4b15f6951860431b193b1763f660521388074aafe",
+  "python/run.py": "c0335399a6d247e775a725ddb2c31342791834dc871a3dfa6d14621b3673588d",
+  "python/judge.py": "7388054049c2dee08f0a329ae82c8d07394d82e726115a8f9c2aa1a5f10326d8",
+  "python/labels.py": "7b90e765b36f2215eeda3366ded41a239653410b52d53bac6c83c7bd92582090",
+  "python/report.py": "57ac894e0e376c90471a9ee6e7d2f3da28316067dee767c29072ae9e0eb689ca"
+ }
+}

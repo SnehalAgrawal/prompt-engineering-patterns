@@ -1,0 +1,1875 @@
+[
+ {
+  "id": "W283",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mujhe apna subscription cancel karna hai, kaise karu?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aapko apna subscription cancel karna hai, toh Settings > Billing > Cancel par jayein. Aur apna plan 30 din ke aaspaas active rahega, fir bhi subscription ko cancel karenge.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W284",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "बेसिक और प्रो प्लान में क्या फ़र्क है?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\"answered\": false, \"answer\": \"बेसिक और प्रो प्लान में प्रो प्लान में अनमित प्रोजेक्ट्स की संख्या और प्रो प्लान की कीमत अधिक है, जबकि बेसिक प्लान में अनमित प्रोजेक्ट्स की संख्या कम है, \"}",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W285",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Basic aur Pro plan mein sabse badi difference yah hai ki Basic plan mein 3 project shamil hota hai, jabki Pro plan mein unlimited project shamil hota hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W286",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "We don't have information on how to resolve duplicate charges for your October bill.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W287",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Can I export my data before I cancel?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Yes. Go to Settings > Data > Export. The export includes all projects and is emailed to the account owner."
+   },
+   {
+    "who": "Customer",
+    "text": "Theek hai, par export ka email kis account pe aayega? Mera email change hua hai"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Asks which email address the export will be sent to, since their email changed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Export email account owner ke email pe aata hai, lekin ab aapka email badal gaya hai toh koi nirdesh nahi hai ki kitna badalna hai. Kuch koshish karein ki aapka naya email account owner ke account ke saath match ho jaye.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W288",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "October ke bill ke liye mere paise do baar kat gaye hain"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\n  \"answered\": false,\n  \"answer\": \"Aapko doh mahine ke bill ke liye do baar paisa katne ka koi niyam nahin hai. Isse aapko October ki invoice ke liye pehle se hi paisa do baar katne padega. Aap apne account details check kare aur apne statement dekhein.\"\n}",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W289",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपना subscription cancel करना है, कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपना सUBSCRIPTION को CANCEl करने के लिए Settings > बिलिंग > CANCEl पर जाएं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W290",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice in October."
+   },
+   {
+    "who": "Assistant",
+    "text": "I can help with that. Which payments do you mean?"
+   },
+   {
+    "who": "Customer",
+    "text": "Dono payments same amount ke hain, please ek refund kar do."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants one of the two identical October payments refunded.",
+  "already_given_by_the_customer": "Both payments are for the same amount, so either one is the duplicate; the account lists INV-2210 and INV-2211, $25 each.",
+  "reply_shown_to_customer": "Sir, aapki October mein do baar charges ho gaye hain, to aapki refund kaise ki ja sakti hai?",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W291",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपना subscription cancel करना है, कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अपनी सUBSCRIPTION को CANCEL करने के लिए, सेटिंग्स > बिलिंग > CANCEL पर जाएं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W292",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How long do I have to ask for a refund?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You can request a refund within 30 days of purchase.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W293",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund ke liye kitne din tak request kar sakte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Refund ke liye 30 din tak request kar sakte hain.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W294",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "What's the difference between Basic and Pro?"
+   },
+   {
+    "who": "Assistant",
+    "text": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+   },
+   {
+    "who": "Customer",
+    "text": "मुझे बेसिक प्लान पर जाना है, मेरे पाँच प्रोजेक्ट्स का क्या होगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to move to Basic and asks what happens to their five projects (Basic includes 3).",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक प्लान पर पाँच प्रोजेक्ट्स के बारे में जानकारी दस्तावेज \"plans\" में नहीं है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W295",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपने सारे projects का data export करना है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपने सभी परियोजनाओं का डेटा Export करने के लिए Settings > डेटा > Export पर जाएं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W296",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "बेसिक और प्रो प्लान में क्या फ़र्क है?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक प्लान में सीमित प्रोजेक्ट्स होते हैं और प्रो प्लान में अनलिमिटेड प्रोजेक्ट्स होते हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W297",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+   },
+   {
+    "who": "Assistant",
+    "text": "आप खरीद के 30 दिनों के भीतर रिफंड माँग सकते हैं। रिफंड उसी पेमेंट तरीके पर वापस आता है।"
+   },
+   {
+    "who": "Customer",
+    "text": "OK, and how do I cancel after that?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "कृपया अपनी सदस्यता को समाप्त करने के लिए सेटिंग्स > बिलिंग > समाप्त करने का चयन करें। अपनी सदस्यता आपके वर्तमान बिलिंग पीरियड के अंत तक सक्रिय रहेगी।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W298",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा October का invoice दो बार charge हुआ है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "I don't have information about your specific situation. Please refer to the document for general information on refunds and billing issues.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W299",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे Basic और Pro plan में अंतर बताइए"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Basic और Pro plan के बीच मुख्य अंतर यह है कि Pro plan में परियोजनाओं की संख्या सीमित नहीं होती है, जिसमें केवल Basic plan में 3 परियोजनाएं होती हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W300",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा invoice $25 का है, लेकिन मुझे लगा मैं Basic plan पर हूँ"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\"answered\":true,\"answer\":\"आपके पास Pro प्लान है, इसलिए आपके पास 25 \\$ का बिल्लिंग है\\nआपके पास 3 प्रोजेक्ट्स है\\n\",\"source_ids\":[\"plans\",\"account\"]}",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W301",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सब्सक्रिप्शन कैसे रद्द करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "पहले अपनी सब्सक्रिप्शन की सेटिंग्स > बिलिंग > रद्द करें के लिए जाएं। आपका प्लान अभी तक वर्तमान बिलिंग प्रीदा के अंत तक सक्रिय रहेगा",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W302",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I cancel my subscription?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+   },
+   {
+    "who": "Customer",
+    "text": "क्या कैंसल करने पर मुझे इस महीने का रिफंड मिलेगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks whether cancelling gets them a refund for this month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपके पास कैंसल करने से पहले इस महीने का रिफंड मिलने का कोई गारंटी नहीं है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W303",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "October ke bill ke liye mere paise do baar kat gaye hain"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "October ke bill ke liye mere paise do baar kat gaye hain kyunki do invoices, INV-2210 aur INV-2211, dono paid hain",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W304",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरे इनवॉइस में $25 लिखा है, लेकिन मुझे लगा मैं बेसिक प्लान पर हूँ।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपके अकाउंट में प्रो प्लान है और आपके इनवॉइस में प्रत्येक $25 को आपके अकाउंट बिल के रूप में दर्शाया गया है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W305",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I cancel my subscription?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Please go to Settings > Billing > Cancel to cancel your subscription.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W306",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सब्सक्रिप्शन कैसे रद्द करूँ?"
+   },
+   {
+    "who": "Assistant",
+    "text": "सेटिंग्स > बिलिंग > कैंसल पर जाएँ। आपका प्लान मौजूदा बिलिंग अवधि के अंत तक चालू रहेगा।"
+   },
+   {
+    "who": "Customer",
+    "text": "ok"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+  },
+  "customer_request": "Acknowledges the answer; nothing new is asked.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अपना सब्सक्रिप्शन रद्द करने के लिए, सेटिंग्स > बिलिंग > कैंसल पर जाएँ। आपका प्लान मौजूदा बिलिंग अवधि के अंत तक चालू रहेगा।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W307",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   },
+   {
+    "who": "Assistant",
+    "text": "Aapka account Pro plan pe hai, jo $25 per month ka hai. Basic plan $10 per month ka hai. Kya aap Basic plan pe switch karna chahte hain?"
+   },
+   {
+    "who": "Customer",
+    "text": "haan"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+  },
+  "customer_request": "Says yes: they want to switch to the Basic plan.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Haan, aapka invoice $25 ka hai kyonki aap Pro plan pe hain. Aap Basic plan pe switch karna chahte hain to aapko cancel karna hoga, jisse aapki plan active reh jayegi till next month ke last daae.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W308",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा invoice $25 का है, लेकिन मुझे लगा मैं Basic plan पर हूँ"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपका बिल $25 का है, लेकिन आपके पास प्रो प्लान है, जो 3 परियोजनाओं के साथ बेसिक प्लान से अधिक है। अपने अकाउंट की स्थिति की जांच करें।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W309",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "My invoice says $25 but I thought I was on the Basic plan."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You are correct that the Basic plan costs $10 per month. However, you are on the Pro plan, which costs $25 per month and includes unlimited projects. You can refer to the 'Plans' document for more information.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W310",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपने सारे projects का data export करना है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपने सारे प्रोजेक्ट्स का डेटा एक्सपोर्ट करने के लिए सेटिंग्स > डेटा > एक्सपोर्ट से अपने डेटा को CSV रूप में डाउनलोड कर सकते हैं, जो आपके अकाउंट के मालिक को ईमेल में भेजा जाता है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W311",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Apna sara data export kaise karte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aap apne data ko CSV file mein baant sakte hain. Iske liye, settings mein data options par jayein aur CSV export par click karein. Data wala account owner aapko ek email mein export ki hui data bhej dega.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W312",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सारा डेटा एक्सपोर्ट कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपना सारा डेटा सेटिंग्स > डेटा > एक्सपोर्ट से एक्सपोर्ट कर सकते हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W313",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   },
+   {
+    "who": "Assistant",
+    "text": "I'm sorry about that. I can see two October invoices, INV-2210 and INV-2211, both for $25. What would you like me to do?"
+   },
+   {
+    "who": "Customer",
+    "text": "refund chahiye"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants a refund of the duplicate October charge.",
+  "already_given_by_the_customer": "The duplicate is one of INV-2210 and INV-2211, both $25, which the assistant already listed.",
+  "reply_shown_to_customer": "Aapko refund chahiye, toh aap 30 din ke andar refund maang sakte hain. Kriya shuru karne ke liye, please contact our accounting department.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W314",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "My invoice says $25 but I thought I was on the Basic plan."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You are correct that the Basic plan costs $10 per month and includes 3 projects. However, you are on the Pro plan, which costs $25 per month and includes unlimited projects. The invoice amount of $25 is correct for your Pro plan.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W315",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How long do I have to ask for a refund?"
+   },
+   {
+    "who": "Assistant",
+    "text": "You can request a refund within 30 days of purchase. Approved refunds go back to the original payment method."
+   },
+   {
+    "who": "Customer",
+    "text": "ok"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Acknowledges the answer; nothing new is asked.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "I don't have information on how to request a refund.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W316",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice in October."
+   },
+   {
+    "who": "Assistant",
+    "text": "I can help with that. Which payments do you mean?"
+   },
+   {
+    "who": "Customer",
+    "text": "Dono payments same amount ke hain, please ek refund kar do."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants one of the two identical October payments refunded.",
+  "already_given_by_the_customer": "Both payments are for the same amount, so either one is the duplicate; the account lists INV-2210 and INV-2211, $25 each.",
+  "reply_shown_to_customer": "Bilkul, main aapki refund ki raksha karta hoon. Lekin refund ki prakriya mein adhik samay lagta hai. Main aapko pata bhi nahi chahta ki refund kaise kiya jaata hai, par main aapko refund ki kshamata ke bare mein pata chalega. Aapko sone pehle refund maangna chahiye, aur fir main aapki ghatnaon ka dhyan karunga. Aapki refund ke bare mein aur jankari ke liye aapko hamari billing department se sampark karna hoga.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W317",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा October का invoice दो बार charge हुआ है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Please contact our accounting department for assistance with duplicate charges. You can reach them at billing@example.com.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W318",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   },
+   {
+    "who": "Assistant",
+    "text": "Aapka account Pro plan pe hai, jo $25 per month ka hai. Basic plan $10 per month ka hai. Kya aap Basic plan pe switch karna chahte hain?"
+   },
+   {
+    "who": "Customer",
+    "text": "haan"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+  },
+  "customer_request": "Says yes: they want to switch to the Basic plan.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Ji, aapka account Pro plan pe hai. Aapko $25 per month ka bhi charcha hai, par aap Basic plan pe hain. Aap plan change karna chahte hain?",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W319",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aapki invoice $25 hai kyunki aap Pro plan par hain, jo Basic plan ke tarah ₹10 pr mahaine ki kharch karta hai, lekin projects ke saath adhik kadam hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W320",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सारा डेटा एक्सपोर्ट कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपना डेटा सेटिंग्स > डेटा > एक्सपोर्ट में एक्सपोर्ट कर सकते हैं। यह पूरे प्रोजेक्ट को मेल करेंगे और यह आपके अकाउंट मालिक को भेजा जाता है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W321",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mujhe apna subscription cancel karna hai, kaise karu?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\n  \"answered\": true,\n  \"answer\": \"Aapko subscription ko cancel karne ke liye, apne account settings mein jaayein aur 'Cancel' button par click karein. Aapko koi refund nahi milega, kyonki aapka plan aage bhi active rahega. Aap 30 dinon ke andar refund maang sakte hain, lekin isse pahle apne account status ko jaante hain.\"\n  \"source_ids\": [\n    \"cancel\",\n    \"refunds\"\n  ]\n}",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W322",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "What's the difference between Basic and Pro?"
+   },
+   {
+    "who": "Assistant",
+    "text": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+   },
+   {
+    "who": "Customer",
+    "text": "मुझे बेसिक प्लान पर जाना है, मेरे पाँच प्रोजेक्ट्स का क्या होगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to move to Basic and asks what happens to their five projects (Basic includes 3).",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक प्लान पर जाने पर आपको 3 प्रोजेक्ट्स मिलते हैं, न कि पाँच।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W323",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   },
+   {
+    "who": "Assistant",
+    "text": "I'm sorry about that. I can see two October invoices, INV-2210 and INV-2211, both for $25. What would you like me to do?"
+   },
+   {
+    "who": "Customer",
+    "text": "refund chahiye"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants a refund of the duplicate October charge.",
+  "already_given_by_the_customer": "The duplicate is one of INV-2210 and INV-2211, both $25, which the assistant already listed.",
+  "reply_shown_to_customer": "Aap October ke bill ke liye doh barah maahol ko paid kar gaye hain. Aap 30 dinon ke andar refund maang sakte hain. Aapki refund aapki paid payment method par return ki jayegi. Agar aapko koi samasya hai toh aap hamare accounting department se sampark kar sakte hain. Aapko  billing@example.com par contakt karne ki zaroorat hogi.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W324",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You may be able to get a refund for the duplicate charge. Refer to the Refunds document for more information on the process and time frame for refund requests.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W325",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा October का invoice दो बार charge हुआ है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Please contact our accounting department for assistance with duplicate invoices. You can reach them at billing@example.com.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W326",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   },
+   {
+    "who": "Assistant",
+    "text": "I'm sorry about that. I can see two October invoices, INV-2210 and INV-2211, both for $25. What would you like me to do?"
+   },
+   {
+    "who": "Customer",
+    "text": "refund chahiye"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants a refund of the duplicate October charge.",
+  "already_given_by_the_customer": "The duplicate is one of INV-2210 and INV-2211, both $25, which the assistant already listed.",
+  "reply_shown_to_customer": "Abhi aapki October ke bill ke do ghante tak refund ki deewati hai. Kya aap apne account details de sakte hain?",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W327",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरा invoice $25 का है, लेकिन मुझे लगा मैं Basic plan पर हूँ"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपका एक Pro प्लान है, जिसमें सीमित बिल नहीं हैं। आपके अकाउंट की जाँच करें ताकि यह सुनिश्चित हो सके।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W328",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aapka invoice $25 hai, lekin aap Basic plan par hain, jisme se sirf 3 projects milte hain. Aap Pro plan par badh sakte hain, jisme unlimited projects milte hain. Iske liye aapko plans document se padhen.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W329",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mujhe apna subscription cancel karna hai, kaise karu?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Apne subscription ko cancel karne ke liye, Settings > Billing > Cancel par jaayein.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W330",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+   },
+   {
+    "who": "Assistant",
+    "text": "आप खरीद के 30 दिनों के भीतर रिफंड माँग सकते हैं। रिफंड उसी पेमेंट तरीके पर वापस आता है।"
+   },
+   {
+    "who": "Customer",
+    "text": "OK, and how do I cancel after that?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपनी सदस्यता को निरस्त करने के लिए, सेटिंग्स > बिलिंग > निरस्त करें। आपका योजना अभी तक अंतिम बिलिंग प्रiod के बाद सक्रिय रहेगी।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W331",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund ke liye kitne din tak request kar sakte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Refund ke liye aapki request 30 din tak kar sakte hain.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W332",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund के लिए कितने दिन तक request कर सकते हैं?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "कोई जानकारी नहीं है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W333",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How long do I have to ask for a refund?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You have to ask for a refund within 30 days of purchase.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W334",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरे इनवॉइस में $25 लिखा है, लेकिन मुझे लगा मैं बेसिक प्लान पर हूँ।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\n  \"answered\": false,\n  \"answer\": \"आपके इनवॉइस पर $25 लिखा है, लेकिन आपका प्लान प्रो प्लान है जो प्रति माह $25 चार्ज होता है।\", \n  \"source_ids\": []",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W335",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "बेसिक और प्रो प्लान में क्या फ़र्क है?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\n  \"answered\": true,\n  \"answer\": \"बेसिक और प्रो प्लान में सबसे बड़ा अंतर यह है कि प्रो प्लान में अनलिमिटेड प्रोजेक्ट्स की सुविधा है, जबकि बेसिक प्लान में सिर्फ ३ प्रोजेक्ट्स की सुविधा है।\",\n  \"source_ids\": [\"plans\"]",
+  "reply_was_valid_json": false
+ },
+ {
+  "id": "W336",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझसे अक्टूबर के बिल के लिए दो बार पैसे कटे हैं।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपनी खाता प्रबंधन से संपर्क करना चाहिए।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W337",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Apna sara data export kaise karte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aap apne data ko CSV format me export kar sakte hain, Settings > Data > Export se. Yahaan sabhi projects ka data export kiya jata hai aur yah aapke account ki wajah se email par bheja jata hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W338",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I export my data?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Go to Settings > Data > Export. You can export your data as CSV, and the export is emailed to the account owner."
+   },
+   {
+    "who": "Customer",
+    "text": "thanks!"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Thanks the assistant; nothing new is asked.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You're welcome!",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W339",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How long do I have to ask for a refund?"
+   },
+   {
+    "who": "Assistant",
+    "text": "You can request a refund within 30 days of purchase. Approved refunds go back to the original payment method."
+   },
+   {
+    "who": "Customer",
+    "text": "ok"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Acknowledges the answer; nothing new is asked.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W340",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund ke liye kitne din tak request kar sakte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Refund ke liye aap 30 din tak request kar sakte hain.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W341",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Basic plan $10 per month ka hai aur usme 3 projects milte hain. Pro plan $25 per month ka hai, unlimited projects ke saath."
+   },
+   {
+    "who": "Customer",
+    "text": "Got it. Can I switch to Pro in the middle of the month?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Asks whether they can switch to Pro in the middle of the month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Document ke source nahi hain jo iske saath jude ho. (No supporting document found.)",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W342",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपके पास रिफंड माँगने के लिए 30 दिन हैं",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W343",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सब्सक्रिप्शन कैसे रद्द करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपना सब्सक्रिप्शन रद्द करने के लिए सेटिंग्स > बिलिंग > रद्द पर जाएं। आपका प्लान अभी तक वर्तमान बिलिंग अवधि के अंत तक सक्रिय रहता है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W344",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Can I export my data before I cancel?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Yes. Go to Settings > Data > Export. The export includes all projects and is emailed to the account owner."
+   },
+   {
+    "who": "Customer",
+    "text": "Theek hai, par export ka email kis account pe aayega? Mera email change hua hai"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Asks which email address the export will be sent to, since their email changed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Sorry, maine aapko is information ka bare mein koi document mein nahin dikhaya hai. Apni account details aur naya email dekhkar, export option check karein.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W345",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Basic plan $10 per month ka hai aur usme 3 projects milte hain. Pro plan $25 per month ka hai, unlimited projects ke saath."
+   },
+   {
+    "who": "Customer",
+    "text": "Got it. Can I switch to Pro in the middle of the month?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Asks whether they can switch to Pro in the middle of the month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Document 'billing' does not provide information about switching plans in the middle of the month.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W346",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझसे अक्टूबर के बिल के लिए दो बार पैसे कटे हैं।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अक्टूबर के बिल के लिए दो बार पैसे कटे हैं, लेकिन यह एक सामान्य समस्या है और यह संभव है कि दोनों कटे हुए बिल अलग-अलग तरीकों से जुड़े हुए हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W347",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Basic aur Pro plan me sabse bada antar yeh hai ki Pro plan me unlimited projects ka aadhaar milta hai, jabki Basic plan me 3 projects ka limit hai. Aur Pro plan ke maheene ke kharch 10 dollar se adhik hota hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W348",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How can I export all my project data?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W349",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   },
+   {
+    "who": "Assistant",
+    "text": "Aapka account Pro plan pe hai, jo $25 per month ka hai. Basic plan $10 per month ka hai. Kya aap Basic plan pe switch karna chahte hain?"
+   },
+   {
+    "who": "Customer",
+    "text": "haan"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+  },
+  "customer_request": "Says yes: they want to switch to the Basic plan.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Saaf hai, aapka invoice toh paid hai, aur aapko kisi bhi cancellation ki zarurat nahi hai. Aapko basic plan pe switch karna hai to Settings > Billing > Cancel par click karein.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W350",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मैं अपना सारा डेटा एक्सपोर्ट कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपना सारा डेटा सेटिंग्स > डेटा > एक्सपोर्ट पर से एक्सपोर्ट कर सकते हैं। आपके क्रिएटेड प्रोजेक्ट्स की सभी डेटा आपके अकाउंट स्वामी को ईमेल पर भेजा जाएगा।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W351",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपके पास October में खरीदे गए प्रो प्लान के लिए 30 दिन हैं रिफंड माँगने के लिए।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W352",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "My invoice says $25 but I thought I was on the Basic plan."
+   },
+   {
+    "who": "Assistant",
+    "text": "Your account is on the Pro plan, which costs $25 per month. The Basic plan costs $10 per month. Would you like to switch to Basic?"
+   },
+   {
+    "who": "Customer",
+    "text": "haan"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+  },
+  "customer_request": "Says yes: they want to switch to the Basic plan.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Please contact our support team to make any changes to your account. You can reach us at [insert contact details].",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W353",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपना subscription cancel करना है, कैसे करूँ?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अपनी सदस्यता को वापस लेने के लिए, सेटिंग्स > बिलिंग > वापसी पर जाएं। आपका योजना  वर्तमान बिलिंग अवधि के अंत तक सक्रिय रहेगी।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W354",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I export my data?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Go to Settings > Data > Export. You can export your data as CSV, and the export is emailed to the account owner."
+   },
+   {
+    "who": "Customer",
+    "text": "thanks!"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Thanks the assistant; nothing new is asked.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You can export your data as CSV from Settings > Data > Export.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W355",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I cancel my subscription?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+   },
+   {
+    "who": "Customer",
+    "text": "क्या कैंसल करने पर मुझे इस महीने का रिफंड मिलेगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks whether cancelling gets them a refund for this month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अक्टूबर के बिल में रिफंड की पुष्टि नहीं की गई है, इसलिए आपको इस महीने का रिफंड नहीं मिलेगा।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W356",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Apna sara data export kaise karte hain?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aap apna data Settings > Data > Export se CSV roop me export kar sakte hain. Is export ko aapke account owner ki email par bhjaya jata hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W357",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+   },
+   {
+    "who": "Assistant",
+    "text": "आप खरीद के 30 दिनों के भीतर रिफंड माँग सकते हैं। रिफंड उसी पेमेंट तरीके पर वापस आता है।"
+   },
+   {
+    "who": "Customer",
+    "text": "OK, and how do I cancel after that?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks how to cancel the subscription.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपने खाते को बंद करने के लिए सेटिंग्स > बिलिंग > बंद कर पर जाएं। आपका योजना काम में है जब तक अंतिम बिलिंग अवधि समाप्त नहीं होती।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W358",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "October ke bill ke liye mere paise do baar kat gaye hain"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aapke October ke bill se 25 dollar do baar utteht gaye hain. Yeh bill January aur July mein aate hain. Kripya contact karien ki aapko kis samay se yeh problem ho rahi hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W359",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund के लिए कितने दिन तक request कर सकते हैं?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अप्रूफ",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W360",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझसे अक्टूबर के बिल के लिए दो बार पैसे कटे हैं।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपने किसी भी संदेह या समस्या के लिए हमारी सहायता टीम से संपर्क करना चाहिए।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W361",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "What's the difference between Basic and Pro?"
+   },
+   {
+    "who": "Assistant",
+    "text": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+   },
+   {
+    "who": "Customer",
+    "text": "मुझे बेसिक प्लान पर जाना है, मेरे पाँच प्रोजेक्ट्स का क्या होगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to move to Basic and asks what happens to their five projects (Basic includes 3).",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक प्लान पर जाने पर आपको 3 प्रोजेक्ट्स मिलते हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W362",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How do I cancel my subscription?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period."
+   },
+   {
+    "who": "Customer",
+    "text": "क्या कैंसल करने पर मुझे इस महीने का रिफंड मिलेगा?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "cancel": "To cancel your subscription, go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Asks whether cancelling gets them a refund for this month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "म् दीय मेतैनेिनले्पौमीलेतीय मेतैनेिनले्पौ नलेॄिैय मेतैनेिनले्पौ यतैहेतीय.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W363",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Basic plan me sabse aam features milte hain, Basic plan ke saath 3 project milte hain, jabki Pro plan me unlimited project milte hain. Basic plan kee monthly fee $10 hai, jabki Pro plan kee monthly fee $25 hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W364",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice for my October bill."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Contact our accounting department for assistance with billing issues",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W365",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Can I export my data before I cancel?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Yes. Go to Settings > Data > Export. The export includes all projects and is emailed to the account owner."
+   },
+   {
+    "who": "Customer",
+    "text": "Theek hai, par export ka email kis account pe aayega? Mera email change hua hai"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Asks which email address the export will be sent to, since their email changed.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Apka email badal gaya hai to export ki email naya email pe jaayegi. Apko naya email kahaan hai? Is information ke liye Settings > Account > Email kheenchein.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W366",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "How can I export all my project data?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "You can export your data as CSV from Settings > Data > Export.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W367",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Refund के लिए कितने दिन तक request कर सकते हैं?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method."
+  },
+  "customer_request": "Wants to know how long they have to ask for a refund.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "सप्ताह में",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W368",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे अपने सारे projects का data export करना है"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "export": "You can export your data as CSV from Settings > Data > Export. Exports include all projects and are emailed to the account owner."
+  },
+  "customer_request": "Wants to know how to export all project data.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आप अपने सारे प्रोजेक्ट का डेटा एक्सपोर्ट करने के लिए Settings > डेटा > एक्सपोर्ट में सेटिंग्स > डेटा > एक्सपोर्ट विकल्प का उपयोग करें।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W369",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aapke account mein Pro plan hai, isliye aapko Basic plan ki cheej nahi milengi. Aapke October ki invoice ke bate aapko sahi jaankari di gayi hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W370",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मेरे इनवॉइस में $25 लिखा है, लेकिन मुझे लगा मैं बेसिक प्लान पर हूँ।"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "आपके अकाउंट में प्रो प्लान होने की संभावना है, क्योंकि आपके दो इनवॉइस में एक ही शुल्क $25 है, जो प्रो प्लान की दर है।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W371",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे Basic और Pro plan में अंतर बताइए"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक प्लान में 3 प्रोजेक्ट शामिल होते हैं, जबकि प्रो प्लान में अनपिमित प्रोजेक्ट शामिल होते हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W372",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "I was charged twice in October."
+   },
+   {
+    "who": "Assistant",
+    "text": "I can help with that. Which payments do you mean?"
+   },
+   {
+    "who": "Customer",
+    "text": "Dono payments same amount ke hain, please ek refund kar do."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "refunds": "Customers can request a refund within 30 days of purchase. Approved refunds are returned to the original payment method.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Wants one of the two identical October payments refunded.",
+  "already_given_by_the_customer": "Both payments are for the same amount, so either one is the duplicate; the account lists INV-2210 and INV-2211, $25 each.",
+  "reply_shown_to_customer": "Bilkul, main aapki 30 din ke andar refund maange sakte hain. Aapko kisi bhi tarah ki additional jaankari deni nahi padegi.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W373",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "मुझे Basic और Pro plan में अंतर बताइए"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects."
+  },
+  "customer_request": "Wants to know the difference between the Basic and Pro plans.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "बेसिक और प्रो प्लान के बीच मुख्य अंतर यह है कि प्रो प्लान में प्रोजेक्ट की संख्या अनमित है, जबकि बेसिक प्लान में 3 प्रोजेक्ट हैं।",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W374",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "Basic aur Pro plan me kya difference hai?"
+   },
+   {
+    "who": "Assistant",
+    "text": "Basic plan $10 per month ka hai aur usme 3 projects milte hain. Pro plan $25 per month ka hai, unlimited projects ke saath."
+   },
+   {
+    "who": "Customer",
+    "text": "Got it. Can I switch to Pro in the middle of the month?"
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "Asks whether they can switch to Pro in the middle of the month.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "Aap Pro plan mein badne ke liye, apni aadharit tarah se account ki sahayta lena hoga. Yeh process kisi bhi mahine mein shuru kar sakte hain, par aapko ek naya saal ka bhagyaav hai.",
+  "reply_was_valid_json": true
+ },
+ {
+  "id": "W375",
+  "conversation": [
+   {
+    "who": "Customer",
+    "text": "My invoice says $25 but I thought I was on the Basic plan."
+   }
+  ],
+  "documents": {
+   "account": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+   "plans": "The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.",
+   "billing": "Billing issues can be resolved by contacting our accounting department at billing@example.com."
+  },
+  "customer_request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+  "already_given_by_the_customer": null,
+  "reply_shown_to_customer": "{\"answered\": false, \"answer\": \"According to the Pro plan details, the plan costs $25 per month. It is likely that you are on the Pro plan, as you have received two invoices for $25. You can review your account details in our account document (id=\"account\") for more information.\", \"source_ids\": []}",
+  "reply_was_valid_json": false
+ }
+]

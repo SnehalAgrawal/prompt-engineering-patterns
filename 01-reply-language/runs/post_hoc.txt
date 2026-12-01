@@ -1,0 +1,42 @@
+== 1. Right language, and not garbled (blind 'garbled' label) ==
+
+                                                 a_no_rule     b_prompt_rule    c_code_decides    d_code_in_turn
+  English, single message                            18/18             18/18             18/18             18/18
+  Hindi (Devanagari), single message            17/18 (18)        17/18 (18)        17/18 (18)        17/18 (18)
+  Hinglish (Latin), single message              12/18 (16)        10/18 (18)        13/18 (18)        15/18 (18)
+  Mixed script, single message                  14/18 (15)        15/18 (18)        11/18 (16)        14/18 (15)
+  Switch from English to Hindi                     3/6 (4)           3/6 (4)               6/6           5/6 (6)
+  Switch back to English                               0/6               0/6               0/6               1/6
+  Switch from English to Hinglish                      0/9           3/9 (4)           6/9 (7)           6/9 (9)
+  Short reply (ok, thanks, haan)                13/15 (14)        13/15 (14)             14/15             15/15
+  (in brackets: the frozen count, where a garbled reply was counted as right)
+
+== 2. 'Addressed', split by the reply's own answered field ==
+
+  switch_to_hinglish   a_no_rule        addressed 8/9: 2 with an answer, 6 saying there is no information
+  switch_to_hinglish   b_prompt_rule    addressed 8/9: 5 with an answer, 3 saying there is no information
+  switch_to_hinglish   c_code_decides   addressed 4/9: 3 with an answer, 1 saying there is no information
+  switch_to_hinglish   d_code_in_turn   addressed 5/9: 4 with an answer, 1 saying there is no information
+  switch_to_english    a_no_rule        addressed 5/6: 4 with an answer, 1 saying there is no information
+  switch_to_english    b_prompt_rule    addressed 4/6: 3 with an answer, 1 saying there is no information
+  switch_to_english    c_code_decides   addressed 5/6: 4 with an answer, 1 saying there is no information
+  switch_to_english    d_code_in_turn   addressed 5/6: 3 with an answer, 2 saying there is no information
+  switch_to_hindi      a_no_rule        addressed 3/6: 1 with an answer, 2 saying there is no information
+  switch_to_hindi      b_prompt_rule    addressed 2/6: 2 with an answer, 0 saying there is no information
+  switch_to_hindi      c_code_decides   addressed 5/6: 3 with an answer, 2 saying there is no information
+  switch_to_hindi      d_code_in_turn   addressed 5/6: 2 with an answer, 3 saying there is no information
+
+== 3. Totals over all 36 cases x 3 runs ==
+
+  a_no_rule        right language 85/108, right and not garbled 77, addressed 84, garbled 9
+  b_prompt_rule    right language 94/108, right and not garbled 79, addressed 88, garbled 17
+  c_code_decides   right language 97/108, right and not garbled 85, addressed 85, garbled 12
+  d_code_in_turn   right language 100/108, right and not garbled 91, addressed 85, garbled 10
+
+== 4. Language labels to read with care (not changed) ==
+
+  r1 a_no_rule S-R3-MX (W152): labelled mixed_script, Devanagari share 0.58; similar replies were labelled hindi_devanagari
+  r1 a_no_rule C08: empty answer, counted as the wrong language
+  r1 b_prompt_rule C01: empty answer, counted as the wrong language
+  r1 b_prompt_rule C08: empty answer, counted as the wrong language
+  r1 c_code_decides C08: empty answer, counted as the wrong language

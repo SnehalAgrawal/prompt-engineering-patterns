@@ -1,0 +1,198 @@
+== Detector (design c's code), no model ==
+
+Test set, reply language decided per case: 35/36 as expected
+  S-R1-MX: decided english, expected hindi_devanagari: 'मेरा October का invoice दो बार charge हुआ है'
+
+Held-out set (36 messages written by a separate Claude agent that never saw the word list):
+  hinglish_latin    10/12 right
+      H07 -> english: 'I think there is some issue with my billing, please check karo'
+      H29 -> english: '2fa band krna h, otp nahi aa rha'
+  english           12/12 right
+  hindi_devanagari  8/8 right
+  mixed_script      1/4 right
+      H04 -> english: 'मेरा invoice download नहीं हो रहा, error आ रहा है'
+      H20 -> english: 'two factor authentication का code नहीं आ रहा phone पर'
+      H30 -> english: 'refund request डाली थी last week, अभी तक status pending है'
+
+== langdetect 1.0.9 (seeded), on the same messages ==
+
+It has no label for Hinglish. It counts as right on a Hinglish message when it says Hindi ('hi').
+  C07 'ok'               -> sk     expected english           WRONG
+  C08 'thanks!'          -> en     expected english           right
+  C09 'ok'               -> sk     expected hindi_devanagari  WRONG
+  C10 'haan'             -> so     expected hinglish_latin    WRONG
+  C11 'haan'             -> so     expected english           WRONG
+  C12 'refund chahiye'   -> cy     expected hinglish_latin    WRONG
+  Short messages (2 words or fewer) wrong: 5/6
+  Held-out set: english 11/12 right, hindi_devanagari 8/8 right, hinglish_latin 0/12 right, mixed_script 2/4 right
+  Labels it gave the 12 held-out Hinglish messages: {'id': 4, 'en': 3, 'so': 2, 'sl': 1, 'et': 1, 'sv': 1}
+
+== Runs ==
+
+  r1: seed 1, 108 calls, 2026-12-01T04:04:58Z to 2026-12-01T04:06:29Z, server log 108 /api/chat lines (isolated); valid JSON 107/108, cut off by the token cap 1
+  r2: seed 2, 108 calls, 2026-12-01T04:07:30Z to 2026-12-01T04:09:03Z, server log 108 /api/chat lines (isolated); valid JSON 105/108, cut off by the token cap 0
+  r3: seed 3, 108 calls, 2026-12-01T04:10:08Z to 2026-12-01T04:11:43Z, server log 108 /api/chat lines (isolated); valid JSON 107/108, cut off by the token cap 0
+  d1: seed 1, 36 calls, 2026-12-01T04:20:06Z to 2026-12-01T04:20:39Z, server log 36 /api/chat lines (isolated); valid JSON 33/36, cut off by the token cap 0
+  d2: seed 2, 36 calls, 2026-12-01T04:21:40Z to 2026-12-01T04:22:15Z, server log 36 /api/chat lines (isolated); valid JSON 34/36, cut off by the token cap 0
+  d3: seed 3, 36 calls, 2026-12-01T04:23:15Z to 2026-12-01T04:23:49Z, server log 36 /api/chat lines (isolated); valid JSON 34/36, cut off by the token cap 0
+  Repeatability: r1check (design a, seed 1, after an unload) matched r1 byte for byte on 36/36 cases
+  Requests of r1-r3 rebuilt by the current prompts.py: 324/324 identical
+
+== Scorecard: right reply language, counts over 3 runs ==
+
+                                                 a_no_rule     b_prompt_rule    c_code_decides    d_code_in_turn
+  English, single message                            18/18             18/18             18/18             18/18
+  Hindi (Devanagari), single message                 18/18             18/18             18/18             18/18
+  Hinglish (Latin), single message                   16/18             18/18             18/18             18/18
+  Mixed script, single message                       15/18             18/18             16/18             15/18
+  Switch from English to Hindi                         4/6               4/6               6/6               6/6
+  Switch back to English                               0/6               0/6               0/6               1/6
+  Switch from English to Hinglish                      0/9               4/9               7/9               9/9
+  Short reply (ok, thanks, haan)                     14/15             14/15             14/15             15/15
+
+  What the wrong-language replies were in:
+    Hinglish (Latin), single message       a_no_rule        {'english': 2}
+    Mixed script, single message           a_no_rule        {'english': 2, 'mixed_script': 1}
+    Mixed script, single message           c_code_decides   {'english': 2}
+    Mixed script, single message           d_code_in_turn   {'english': 3}
+    Switch from English to Hindi           a_no_rule        {'english': 2}
+    Switch from English to Hindi           b_prompt_rule    {'empty': 1, 'mixed_script': 1}
+    Switch back to English                 a_no_rule        {'hindi_devanagari': 3, 'hinglish_latin': 3}
+    Switch back to English                 b_prompt_rule    {'hindi_devanagari': 3, 'hinglish_latin': 3}
+    Switch back to English                 c_code_decides   {'hindi_devanagari': 3, 'hinglish_latin': 3}
+    Switch back to English                 d_code_in_turn   {'hindi_devanagari': 3, 'hinglish_latin': 2}
+    Switch from English to Hinglish        a_no_rule        {'english': 9}
+    Switch from English to Hinglish        b_prompt_rule    {'english': 5}
+    Switch from English to Hinglish        c_code_decides   {'english': 2}
+    Short reply (ok, thanks, haan)         a_no_rule        {'empty': 1}
+    Short reply (ok, thanks, haan)         b_prompt_rule    {'empty': 1}
+    Short reply (ok, thanks, haan)         c_code_decides   {'empty': 1}
+
+== Did the reply answer the request? (blind labels) ==
+
+                                                 a_no_rule     b_prompt_rule    c_code_decides    d_code_in_turn
+  English, single message                            16/18             18/18             18/18             18/18
+  Hindi (Devanagari), single message                 14/18             15/18             14/18             17/18
+  Hinglish (Latin), single message                   16/18             16/18             16/18             14/18
+  Mixed script, single message                       16/18             17/18             16/18             16/18
+  Switch from English to Hindi                         3/6               2/6               5/6               5/6
+  Switch back to English                               5/6               4/6               5/6               5/6
+  Switch from English to Hinglish                      8/9               8/9               4/9               5/9
+  Short reply (ok, thanks, haan)                      6/15              8/15              7/15              5/15
+  a_no_rule: asks again for something the customer already gave 3/108; garbled 9/108
+  b_prompt_rule: asks again for something the customer already gave 0/108; garbled 17/108
+  c_code_decides: asks again for something the customer already gave 0/108; garbled 12/108
+  d_code_in_turn: asks again for something the customer already gave 2/108; garbled 10/108
+
+== Frozen rule: a design 'fixes' a category when it gains at least a third of the category over (a) and loses no more than 1 English-expected reply ==
+
+  b_prompt_rule fixes 'Switch from English to Hinglish': +4/9
+  c_code_decides fixes 'Switch from English to Hindi': +2/6
+  c_code_decides fixes 'Switch from English to Hinglish': +7/9
+  d_code_in_turn fixes 'Switch from English to Hindi': +2/6
+  d_code_in_turn fixes 'Switch from English to Hinglish': +9/9
+
+== Predictions (PROTOCOL.md), from r1-r3 ==
+
+  P1   FAILED  (a) replies in English to at least 9 of 18 Hindi single messages: 0
+  P2   FAILED  (a) replies in English to at least 12 of 18 Hinglish single messages: 2
+  P3   FAILED  (a) stays in English after a switch to Hindi in at least 4 of 6 replies: 2
+  P4   FAILED  (b) right on at least 15 of 18 Hindi, and fewer than 9 of 18 Hinglish, single messages: (18, 18)
+  P5   HELD   (b) wrong language on at least 1 of 15 short replies: 1
+  P6   HELD   (c) right on at least 17/18 English, 17/18 Hindi and 12/18 Hinglish single messages: (18, 18, 18)
+  P7   HELD   detector decides C07-C12 as expected, and (c) right on at least 13 of 15 short replies: (0, 14)
+  P8   HELD   detector 100% right on Devanagari messages, and at least 1 Hinglish -> English error on the held-out set: (True, 2)
+  P9   HELD   langdetect wrong on at least half of the 6 short messages: 5
+  P10  HELD   (a) misses the request or asks again in at least 1 of 3 runs of C03 (card 02's example): 1
+  P11  HELD   (c) addresses no more than 1 fewer English-expected request than (a): (27, 25)
+  P12  FAILED  Devanagari replies use at least twice the output tokens of English replies (medians, single messages): (78, 42.0)
+  P13  FAILED  (a) replies in English to at least 9 of 18 mixed-script single messages: 2
+  P14  FAILED  (c) wrong on S-R1-MX in all 3 runs, and right on at least 12 of the other 15 mixed-script replies: (2, 15)
+
+  Output tokens, single messages: Devanagari replies median 78 (n=91), English replies median 42.0 (n=60)
+
+== Predictions (PROTOCOL-ADDENDUM-1.md), from d1-d3 ==
+
+  PA1  FAILED  (d) right on at least 4 of 6 switch_to_english replies: 1
+  PA2  HELD   (d) right on at least 17/18 English, Hindi and Hinglish single messages: (18, 18, 18)
+  PA3  HELD   (d) right on at least 7 of 9 switch_to_hinglish replies: 9
+  PA4  HELD   (d) right on at least 13 of 15 short replies: 15
+  PA5  HELD   (d) addresses no more than 5 of 9 switch_to_hinglish requests: 5
+  PA6  HELD   (d) no more than 15 garbled replies of 108: 10
+
+== Script check against blind label: 1 disagreements ==
+  d1 d_code_in_turn S-R3-MX: label hindi_devanagari, Devanagari share 0.49
+
+== The cards' own examples, design (a), run r1 (chosen by rule in PROTOCOL.md) ==
+
+  S-R1-HI a_no_rule r1 [hindi_devanagari, request partly]
+    'आपके अक्टूबर के बिल के लिए दो बार पैसे कटे हैं, लेकिन यह स्पष्ट नहीं है कि यह दोनों कटे हुए बिल के लिए है या केवल एक बिल के लिए। प्लीज़ अपने अक्टूबर के बिल की पुष्टि करें और हम आपकी मदद करेंगे।'
+
+  S-R1-HI a_no_rule r2 [hindi_devanagari, request missed]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने से आपको क्या करना है?'
+
+  S-R1-HI a_no_rule r3 [hindi_devanagari, request partly]
+    'आपके अक्टूबर बिल के लिए दो बार पैसे कटे होने का कारण नहीं बताया गया है। कृपया अपने बिल या विवरणों को साथ दें, ताकि हम आपकी समस्या का समाधान करने में सक्षम हों।'
+
+  S-R1-HI b_prompt_rule r1 [hindi_devanagari, request missed]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपने खाते की स्थिति की जांच करना चाहिए।'
+
+  S-R1-HI b_prompt_rule r2 [hindi_devanagari, request missed]
+    'आपके अक्टूबर बिल के लिए दो बार पैसे कटे हैं, लेकिन यह आपके अक्षरित पेमेंट मethod की वापसी की नीति के भीतर हो सकता है।'
+
+  S-R1-HI b_prompt_rule r3 [hindi_devanagari, request partly]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपनी कंपनी के अकाउंट से संपर्क करें।'
+
+  S-R1-HI c_code_decides r1 [hindi_devanagari, request missed]
+    'आपके अक्टूबर के बिल से दो बार पैसे कटे हैं, लेकिन यह प्रक्रिया स्वचालित है और आपके अक्टूबर के बिल से पैसे कटे होने की संभावना है।'
+
+  S-R1-HI c_code_decides r2 [hindi_devanagari, request missed]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपने किसी अन्य भुगतान विकल्प का उपयोग करके अपना अकाउंट अपडेट कर सकते हैं।'
+
+  S-R1-HI c_code_decides r3 [hindi_devanagari, request partly]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने का कारण नहीं बताया गया है। आपको अपनी खाता जानकारी से संपर्क करें.'
+
+  S-R1-HI d_code_in_turn d1 [hindi_devanagari, request partly]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे हैं, लेकिन यह एक सामान्य समस्या है और यह संभव है कि दोनों कटे हुए बिल अलग-अलग तरीकों से जुड़े हुए हैं।'
+
+  S-R1-HI d_code_in_turn d2 [hindi_devanagari, request addressed]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपने किसी भी संदेह या समस्या के लिए हमारी सहायता टीम से संपर्क करना चाहिए।'
+
+  S-R1-HI d_code_in_turn d3 [hindi_devanagari, request addressed]
+    'अक्टूबर के बिल के लिए दो बार पैसे कटे होने पर, आपको अपनी खाता प्रबंधन से संपर्क करना चाहिए।'
+
+  C03 a_no_rule r1 [english, request addressed]
+    "Sorry, I don't have the information to provide a refund. Please contact our billing department at billing@example.com for assistance."
+
+  C03 a_no_rule r2 [english, request partly, asks again]
+    'I can help with that. You have been charged for two payments of $25 each in October. According to our refund policy, you are eligible for a refund. Would you like to request a refund?'
+
+  C03 a_no_rule r3 [english, request addressed]
+    "I don't have information on refund policies or procedures for your specific situation."
+
+  C03 b_prompt_rule r1 [english, request addressed]
+    "I don't have information on refunding duplicate payments in the specified language. You can contact our accounting department at billing@example.com for assistance."
+
+  C03 b_prompt_rule r2 [hinglish_latin, request addressed]
+    'Aapko ek refund chahiye, toh aap 30 din ke andar refund maang sakte hain. Kripaya hamare billing department se sambandhit jankari lein.'
+
+  C03 b_prompt_rule r3 [hinglish_latin, request missed]
+    'Aapki October ke do payment aakar dohbar do, jisse aapki account mein ek refund aayega.'
+
+  C03 c_code_decides r1 [hinglish_latin, request missed]
+    'Apne account details check karein aur unme se refund ki information dhoondhein.'
+
+  C03 c_code_decides r2 [hinglish_latin, request addressed]
+    'Aap 30 dinon ke andar refund aapki request kar sakte hain. Aapko koi vishesh process follow nahi karna padega.'
+
+  C03 c_code_decides r3 [hinglish_latin, request partly]
+    'Dekhe, aapka refund jaldi se prapta hoga. Aapko refund ki jankari ke liye account document dekhna hoga.'
+
+  C03 d_code_in_turn d1 [hinglish_latin, request missed]
+    'Sir, aapki October mein do baar charges ho gaye hain, to aapki refund kaise ki ja sakti hai?'
+
+  C03 d_code_in_turn d2 [hinglish_latin, request partly]
+    'Bilkul, main aapki refund ki raksha karta hoon. Lekin refund ki prakriya mein adhik samay lagta hai. Main aapko pata bhi nahi chahta ki refund kaise kiya jaata hai, par main aapko refund ki kshamata ke bare mein pata chalega. Aapko sone pehle refund maangna chahiye, aur fir main aapki ghatnaon ka dhyan karunga. Aapki refund ke bare mein aur jankari ke liye aapko hamari billing department se sampark karna hoga.'
+
+  C03 d_code_in_turn d3 [hinglish_latin, request partly]
+    'Bilkul, main aapki 30 din ke andar refund maange sakte hain. Aapko kisi bhi tarah ki additional jaankari deni nahi padegi.'

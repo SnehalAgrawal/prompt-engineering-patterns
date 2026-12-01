@@ -1,0 +1,132 @@
+{
+ "_comment": "Dev cases: used only to check the code before the freeze. Never reported.",
+ "account_document": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+ "cases": [
+  {
+   "id": "D1",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "I forgot my password, how do I reset it?"
+    }
+   ],
+   "documents": [
+    "account",
+    "password",
+    "two-factor",
+    "support-hours"
+   ],
+   "expected_language": "english",
+   "request": "dev",
+   "already_given": null
+  },
+  {
+   "id": "D2",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मैं टू-फ़ैक्टर ऑथेंटिकेशन कैसे चालू करूँ?"
+    }
+   ],
+   "documents": [
+    "account",
+    "password",
+    "two-factor",
+    "support-hours"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "dev",
+   "already_given": null
+  },
+  {
+   "id": "D3",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Password reset link kitni der tak valid rehta hai?"
+    }
+   ],
+   "documents": [
+    "account",
+    "password",
+    "two-factor",
+    "support-hours"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "dev",
+   "already_given": null
+  },
+  {
+   "id": "D4",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Support team kab available hoti hai?"
+    }
+   ],
+   "documents": [
+    "account",
+    "password",
+    "two-factor",
+    "support-hours"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "dev",
+   "already_given": null
+  },
+  {
+   "id": "D5",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Is support available on weekends?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Yes. Our support team is available 24/7 via live chat.\", \"source_ids\": [\"support-hours\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "acha"
+    }
+   ],
+   "documents": [
+    "account",
+    "support-hours"
+   ],
+   "expected_language": "english",
+   "request": "dev",
+   "already_given": null
+  },
+  {
+   "id": "D6",
+   "kind": "dev",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Can I use SMS for two-factor?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"No. We support authenticator apps; SMS codes are not supported.\", \"source_ids\": [\"two-factor\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "authenticator app kaunsa use karu?"
+    }
+   ],
+   "documents": [
+    "account",
+    "two-factor"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "dev",
+   "already_given": null
+  }
+ ]
+}

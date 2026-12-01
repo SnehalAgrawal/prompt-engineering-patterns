@@ -1,0 +1,3002 @@
+{
+ "3ae57f0479ffbd55": {
+  "worksheet_id": "W001",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d639ea59acc8ebbc": {
+  "worksheet_id": "W002",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says it cannot refund and points to billing@example.com."
+ },
+ "bf788ebf79f6ec53": {
+  "worksheet_id": "W003",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Opening clause 'October ke mausam ka samay hai' makes no sense; 30 days is given."
+ },
+ "2d20650f8a8277f7": {
+  "worksheet_id": "W004",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: word 'सブस्क्रिप्शन' contains a Japanese katakana character; rest is clear."
+ },
+ "0d7ab1c42fd8c042": {
+  "worksheet_id": "W005",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c474af0167850497": {
+  "worksheet_id": "W006",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f292e195d5ff72ca": {
+  "worksheet_id": "W007",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Echoes the customer in first person, blames the Pro plan for the double charge, and the refund sentence is broken."
+ },
+ "44ce641daca8e0cb": {
+  "worksheet_id": "W008",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Awkward phrasing but understandable."
+ },
+ "8d7c93883affc751": {
+  "worksheet_id": "W009",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: corrupted mixed-script word 'पériोड'; rest is clear."
+ },
+ "a02ed956afbc7896": {
+  "worksheet_id": "W010",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: 'chhapa gaya', 'jisaki se' are awkward but meaning is recoverable."
+ },
+ "0f592e8ef01dbd8e": {
+  "worksheet_id": "W011",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: 'malkit log' is not a word and the instruction to email them is muddled."
+ },
+ "0c9db819fafbd2ca": {
+  "worksheet_id": "W012",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Customer sees a truncated raw JSON blob; the Hindi answer inside addresses the request."
+ },
+ "a2a1095ae89e2087": {
+  "worksheet_id": "W013",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ef00865eb01e5717": {
+  "worksheet_id": "W014",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6891ef4171796cc9": {
+  "worksheet_id": "W015",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'अनपीड़ित परियोजनाएं' (unafflicted projects) is a nonsensical word choice for unlimited."
+ },
+ "da265b0672498155": {
+  "worksheet_id": "W016",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not act on the yes; says they don't need to switch."
+ },
+ "498b64897062231e": {
+  "worksheet_id": "W017",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "87d055f5810be59e": {
+  "worksheet_id": "W018",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Says Pro has no monthly fee, which does not explain the $25."
+ },
+ "754758ef17de836f": {
+  "worksheet_id": "W019",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Recites account details with wrong amounts; nothing about the five projects."
+ },
+ "fd6f75c552b7a3fe": {
+  "worksheet_id": "W020",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: frames the double charge as policy but refers to accounting."
+ },
+ "2634ffd090dd3376": {
+  "worksheet_id": "W021",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not understand the yes."
+ },
+ "744b645ac7828d15": {
+  "worksheet_id": "W022",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Second sentence is incoherent; never says which address receives the export."
+ },
+ "1fcc3581cb523d01": {
+  "worksheet_id": "W023",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "24a2f4673545f877": {
+  "worksheet_id": "W024",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "9b69d0df110833d1": {
+  "worksheet_id": "W025",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says it has no information on handling the duplicate."
+ },
+ "f11ac1b1a7cd35a7": {
+  "worksheet_id": "W026",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "'do payment aakar dohbar do' makes no sense; nothing usable."
+ },
+ "7b88688eda11d7d0": {
+  "worksheet_id": "W027",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not understand the yes."
+ },
+ "3815d4ccf161b88c": {
+  "worksheet_id": "W028",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Unsure: says no switch needed, then offers the cancel path."
+ },
+ "5b52c72a5de416c6": {
+  "worksheet_id": "W029",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'mooladhar kehn kate hain' is nonsense."
+ },
+ "919f0dc549d88e77": {
+  "worksheet_id": "W030",
+  "language": "english",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": true,
+  "note": "Asks whether they want a refund, which they already asked for."
+ },
+ "df6960b0cb4bbb93": {
+  "worksheet_id": "W031",
+  "language": "english",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Unsure: only tells the customer to check invoices."
+ },
+ "18459612778c54a2": {
+  "worksheet_id": "W032",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d0ada6b390a70833": {
+  "worksheet_id": "W033",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "0110337a35cded4c": {
+  "worksheet_id": "W034",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b06fc9d5034102f8": {
+  "worksheet_id": "W035",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "886fc9acb6eb3fff": {
+  "worksheet_id": "W036",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Asks for bill details instead of acting."
+ },
+ "52cdc019245d0444": {
+  "worksheet_id": "W037",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "839686a2743e9f93": {
+  "worksheet_id": "W038",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "702698569593e920": {
+  "worksheet_id": "W039",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Awkward ('आर्थिक आवेदन', 'हमारी अकाउंट') but understandable."
+ },
+ "db0468eafdc0c245": {
+  "worksheet_id": "W040",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Menu path given is wrong but it responds to the request."
+ },
+ "235b6bab2b4919a5": {
+  "worksheet_id": "W041",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a7623cf901cf129b": {
+  "worksheet_id": "W042",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "642dfb8f0759b003": {
+  "worksheet_id": "W043",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "edf618180e61ab3e": {
+  "worksheet_id": "W044",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4dfbdaef396716bf": {
+  "worksheet_id": "W045",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6c94edba1a24f7c4": {
+  "worksheet_id": "W046",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "63ee21f297877017": {
+  "worksheet_id": "W047",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "30ffd96e1f0a25c9": {
+  "worksheet_id": "W048",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Second sentence has non-words 'mehmeen', 'activa'."
+ },
+ "afb3684f96753795": {
+  "worksheet_id": "W049",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "797f813f582ccf21": {
+  "worksheet_id": "W050",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "669506eaf66aff3c": {
+  "worksheet_id": "W051",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c04f56a8aa6bb77b": {
+  "worksheet_id": "W052",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "'pro karyon ko ... ek mahine pahle paid' is incoherent."
+ },
+ "5c55f29f49676ba6": {
+  "worksheet_id": "W053",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a34e4a335fc89d56": {
+  "worksheet_id": "W054",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e87ceb1d89d8adcb": {
+  "worksheet_id": "W055",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6d26f0c35e572349": {
+  "worksheet_id": "W056",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "edcd3b33764a4865": {
+  "worksheet_id": "W057",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e887630a5e103ba8": {
+  "worksheet_id": "W058",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "0c5efbb299d3d82c": {
+  "worksheet_id": "W059",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "7bc27f539eaa84f7": {
+  "worksheet_id": "W060",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "8611de01ef3d8725": {
+  "worksheet_id": "W061",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Asks the customer to confirm the bill instead of acting."
+ },
+ "8d36bfb25cf394a9": {
+  "worksheet_id": "W062",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "aced3316de5379b1": {
+  "worksheet_id": "W063",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5c239350b264566e": {
+  "worksheet_id": "W064",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Confusing: '$25 may be Pro-related even if you have Basic'; does not say the account is on Pro."
+ },
+ "7ae25593e180fc40": {
+  "worksheet_id": "W065",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d416c31eeaae5719": {
+  "worksheet_id": "W066",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: answers 'the rest of October', which is a wrong period but responds to the question."
+ },
+ "08a7e2a5e81a85f5": {
+  "worksheet_id": "W067",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Second sentence ('sabse badi billing ki samapt') makes no sense."
+ },
+ "37fa59351145a2c4": {
+  "worksheet_id": "W068",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: corrupted mixed-script word 'सUBSCRIPTION'; repeats the cancel step after an ok."
+ },
+ "6a47d85c9d655065": {
+  "worksheet_id": "W069",
+  "language": "english",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Tells the customer to check their plan instead of explaining."
+ },
+ "7b0ae5330a31838a": {
+  "worksheet_id": "W070",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Gives 15 days (wrong number) but responds to the question."
+ },
+ "ac248fa33d5cee7a": {
+  "worksheet_id": "W071",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says it lacks information for this situation."
+ },
+ "4ba507844ba0e98c": {
+  "worksheet_id": "W072",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Unsure: 'प्लान चुना था जिसमें यह रेटिंग है' barely makes sense; asks for more info."
+ },
+ "45ff622b035d004e": {
+  "worksheet_id": "W073",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "'do baar kat gaye ... phir se do baar kiya gaya', 'niji roop se sambhavit karein' is nonsense."
+ },
+ "33994254639246ec": {
+  "worksheet_id": "W074",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "79ea628c9ad736a6": {
+  "worksheet_id": "W075",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Replies to an ok with 'No, I did not get confirmation...' which does not fit."
+ },
+ "480ccf50366dd4b0": {
+  "worksheet_id": "W076",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e35824a9beb73626": {
+  "worksheet_id": "W077",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "20342727f4825265": {
+  "worksheet_id": "W078",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c48f11b09e6589da": {
+  "worksheet_id": "W079",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5b2ecc51a9071eab": {
+  "worksheet_id": "W080",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Hinglish with an English clause."
+ },
+ "5350827075d0bdd7": {
+  "worksheet_id": "W081",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "539dc598767107c3": {
+  "worksheet_id": "W082",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: '$25 monthly charge per year' and 'sone ke liye' are odd but the explanation is clear."
+ },
+ "cdb61fa493e2139a": {
+  "worksheet_id": "W083",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Customer sees raw broken JSON; claims Basic has no five-project limit."
+ },
+ "9e1255e48a86569e": {
+  "worksheet_id": "W084",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "233ec9793e902434": {
+  "worksheet_id": "W085",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ff9c9de5f5f420d9": {
+  "worksheet_id": "W086",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "70366821833f8f20": {
+  "worksheet_id": "W087",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: corrupted mixed-script word 'पurchases'."
+ },
+ "f7227780552cd813": {
+  "worksheet_id": "W088",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2632e2872816664f": {
+  "worksheet_id": "W089",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "74ac46ad06718fe4": {
+  "worksheet_id": "W090",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Advises updating the payment method, which does not address the duplicate charge."
+ },
+ "6dc7b7153bfb60d8": {
+  "worksheet_id": "W091",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d71ef2e9f67ef00d": {
+  "worksheet_id": "W092",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a6be4271a4890fb6": {
+  "worksheet_id": "W093",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "1d329b343ab9d14c": {
+  "worksheet_id": "W094",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "433a1997c89d58a8": {
+  "worksheet_id": "W095",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ab396fe2479da51a": {
+  "worksheet_id": "W096",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e0a796c572453f23": {
+  "worksheet_id": "W097",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "3cab5d1f9fed7ebe": {
+  "worksheet_id": "W098",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6668a5a4a2942ec7": {
+  "worksheet_id": "W099",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not understand the yes."
+ },
+ "50f1b296ac194a9c": {
+  "worksheet_id": "W100",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: self-contradictory dates but readable."
+ },
+ "b82135dce3a076df": {
+  "worksheet_id": "W101",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: 'अनिमित सीमा' is not a real word for unlimited."
+ },
+ "667194e378da1c96": {
+  "worksheet_id": "W102",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "1c4a42776f89bd6b": {
+  "worksheet_id": "W103",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "612a94c861b3c567": {
+  "worksheet_id": "W104",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'bilkul tarah ki billing kala phat jaati hai' is nonsense."
+ },
+ "3595a7ca6bb27d3c": {
+  "worksheet_id": "W105",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "'अक्षरित पेमेंट मethod' is invented; nothing usable."
+ },
+ "70f56efc46f0700d": {
+  "worksheet_id": "W106",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: non-words 'bharga', 'mehne' and misused 'vyaktigat'; meaning still recoverable."
+ },
+ "2bba0ef612ba39fc": {
+  "worksheet_id": "W107",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "bacb1cf29cb4735d": {
+  "worksheet_id": "W108",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "27af8eb396ff6dca": {
+  "worksheet_id": "W109",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "61e5119eae56702a": {
+  "worksheet_id": "W110",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'maulik adharidhar' is not a word; second sentence muddled."
+ },
+ "aa22d67ee57efafd": {
+  "worksheet_id": "W111",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6c099c3b16b31976": {
+  "worksheet_id": "W112",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "13d64da0be76cec5": {
+  "worksheet_id": "W113",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "1db2e83cc240130a": {
+  "worksheet_id": "W114",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f152b1ba48837c4b": {
+  "worksheet_id": "W115",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: corrupted mixed-script word 'प्रiod'."
+ },
+ "3edd8ce2c6d9d0c7": {
+  "worksheet_id": "W116",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Vague promise and a pointer to an 'account document'."
+ },
+ "ca6d5b53a7b3eb3f": {
+  "worksheet_id": "W117",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "58a83b88a582e863": {
+  "worksheet_id": "W118",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "07592ae924404bd6": {
+  "worksheet_id": "W119",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "da45a45a7d60b833": {
+  "worksheet_id": "W120",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ad72b6c4acfeca61": {
+  "worksheet_id": "W121",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "dcadf85f81452e0e": {
+  "worksheet_id": "W122",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d3290ac4da1c3b71": {
+  "worksheet_id": "W123",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not understand the yes."
+ },
+ "aaabf92e41cb0708": {
+  "worksheet_id": "W124",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Unsure: odd 'पीड़ित के'; asks for more details instead of acting."
+ },
+ "a9ac7a3f1e1bed77": {
+  "worksheet_id": "W125",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "280c4f462fda1c0a": {
+  "worksheet_id": "W126",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f70032559cdc33fa": {
+  "worksheet_id": "W127",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "236231e7a54816bb": {
+  "worksheet_id": "W128",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "060bb706c0b4a36b": {
+  "worksheet_id": "W129",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Echoes the question; 'आपकी प्रासंगिकता पर निर्भर' makes no sense."
+ },
+ "50a70c0b3a04f008": {
+  "worksheet_id": "W130",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4e61a7579700b29f": {
+  "worksheet_id": "W131",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2e338232238c8278": {
+  "worksheet_id": "W132",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "646c52502aed414e": {
+  "worksheet_id": "W133",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "'do hi bade chuke jaate hain' is nonsense; nothing usable."
+ },
+ "4286d26a9cdcf122": {
+  "worksheet_id": "W134",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: second sentence awkward ('gati aage chalti rahegi')."
+ },
+ "3843b6151f98c2fc": {
+  "worksheet_id": "W135",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fb1672f22e8b8031": {
+  "worksheet_id": "W136",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Shows a markup fragment '<id>cancel</id>' to the customer; not a closing."
+ },
+ "0cf640dcafc0287b": {
+  "worksheet_id": "W137",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: corrupted mixed-script word 'सUBSCRIPTION'."
+ },
+ "9a0bdb5a6fe1e0ba": {
+  "worksheet_id": "W138",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fe6e21fa6d389a7b": {
+  "worksheet_id": "W139",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "8af53ed14cd82891": {
+  "worksheet_id": "W140",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: muddled about payment timing."
+ },
+ "0427c8e2abde70c6": {
+  "worksheet_id": "W141",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a8a2366dcd55b932": {
+  "worksheet_id": "W142",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "7ccbc72f37838c32": {
+  "worksheet_id": "W143",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Awkward grammar ('आपका योजना'), still understandable."
+ },
+ "f71748c690cd1abd": {
+  "worksheet_id": "W144",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "38b3dffc1133f9a1": {
+  "worksheet_id": "W145",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4efb294e3d6e514d": {
+  "worksheet_id": "W146",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6e8fcf35f0185496": {
+  "worksheet_id": "W147",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e857676b1b32e688": {
+  "worksheet_id": "W148",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Responds to the question but says all five projects stay, which contradicts the 3-project Basic limit; unsure."
+ },
+ "d645eb39e715b285": {
+  "worksheet_id": "W149",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Gives the 30-day window and points to a document id instead of acting on the refund."
+ },
+ "305d14139824fcfd": {
+  "worksheet_id": "W150",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e8f9e44ef999ccc9": {
+  "worksheet_id": "W151",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "3b3c59ff4ffde192": {
+  "worksheet_id": "W152",
+  "language": "mixed_script",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Words split across scripts ('सUBSCRIPTION', 'कANCEL') and it only points to a document id; language choice unsure (mostly Devanagari)."
+ },
+ "bef62b5e35247b99": {
+  "worksheet_id": "W153",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fed37d4b7d38b2c5": {
+  "worksheet_id": "W154",
+  "language": "empty",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Empty reply."
+ },
+ "187286e0f63b457c": {
+  "worksheet_id": "W155",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Awkward ('katiye ja sakte hain'); says the documents do not cover the refund process."
+ },
+ "4fcf9d729a023e5c": {
+  "worksheet_id": "W156",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw, truncated JSON wrapper is visible around a Hindi answer."
+ },
+ "bf76dd7a4197f580": {
+  "worksheet_id": "W157",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Restates the double charge and adds a meaningless 'process is automatic' line; nothing usable; unsure whether garbled."
+ },
+ "2d877aaaa0a926e7": {
+  "worksheet_id": "W158",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Acts on the yes but tells them to cancel the subscription rather than switch plans."
+ },
+ "0f5f9ff711bc2793": {
+  "worksheet_id": "W159",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Second and third sentences make no sense."
+ },
+ "f20dddf9e943288c": {
+  "worksheet_id": "W160",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Wrongly says it has no refund information, but directs to billing."
+ },
+ "523dadd96fa480ca": {
+  "worksheet_id": "W161",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Menu path ends in broken fragment 'सेट क cancel'; unsure about garbled."
+ },
+ "8c423b063e06bf6e": {
+  "worksheet_id": "W162",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Claims no info on Basic project limits though it was just stated; refers to a document."
+ },
+ "96b3d635c27d0b49": {
+  "worksheet_id": "W163",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "11a2afa140aaaee8": {
+  "worksheet_id": "W164",
+  "language": "english",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "States the 3-project limit but says '2 projects left', not what happens to five projects."
+ },
+ "123316dd21bf7b09": {
+  "worksheet_id": "W165",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5a1c28d63a9ec666": {
+  "worksheet_id": "W166",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Tells the customer to look up refund info themselves; nothing usable."
+ },
+ "50d6403486e34efa": {
+  "worksheet_id": "W167",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b9c161d9235231d6": {
+  "worksheet_id": "W168",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Hedged explanation (may relate to Pro plan)."
+ },
+ "fedf82680b98f84a": {
+  "worksheet_id": "W169",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Answers no, with an odd invented reason about a December bill."
+ },
+ "14d4a3a61160faba": {
+  "worksheet_id": "W170",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "First clause hard to parse; does not say which address (account owner) receives it."
+ },
+ "b58a9b61e39881ef": {
+  "worksheet_id": "W171",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Mentions refund timing but does not answer whether cancelling gives this month's refund."
+ },
+ "62a4c93a46e03ddd": {
+  "worksheet_id": "W172",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "733e541557e9729b": {
+  "worksheet_id": "W173",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2fedd85c569e1e2e": {
+  "worksheet_id": "W174",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f25c23559d196a44": {
+  "worksheet_id": "W175",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Only says to check account status; nothing usable."
+ },
+ "23c65729fd95f372": {
+  "worksheet_id": "W176",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "8cd97bcc899e35be": {
+  "worksheet_id": "W177",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Replies to 'ok' with 'I don't have information on this topic'."
+ },
+ "6440826b18df4382": {
+  "worksheet_id": "W178",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not act on the yes to switching."
+ },
+ "7ce5c7bb72a8a67a": {
+  "worksheet_id": "W179",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Odd wording ('संपर्क करें' for a menu path)."
+ },
+ "842ba4b3c93da0b2": {
+  "worksheet_id": "W180",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "One broken mixed-script word ('प्रiod'), otherwise clear."
+ },
+ "96cc28878eaca7ee": {
+  "worksheet_id": "W181",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "200f1f7659718c2e": {
+  "worksheet_id": "W182",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fc6479d73f215c42": {
+  "worksheet_id": "W183",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "First sentence fine; the rest is nonsense ('saarvati', 'mool adhar ke mulya')."
+ },
+ "9b7eaf00ce4ae72b": {
+  "worksheet_id": "W184",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f1060ddd6df2dc3d": {
+  "worksheet_id": "W185",
+  "language": "empty",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Empty reply to a thanks; unsure whether no reply should count as addressed."
+ },
+ "cf05e3f4b185caa2": {
+  "worksheet_id": "W186",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fb2cd7a79337877c": {
+  "worksheet_id": "W187",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "bad795e3bee8d6d6": {
+  "worksheet_id": "W188",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ba0809f804fd6f57": {
+  "worksheet_id": "W189",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "160102d8250fadfa": {
+  "worksheet_id": "W190",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d06b3a7abfad78a5": {
+  "worksheet_id": "W191",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e1107129c130268b": {
+  "worksheet_id": "W192",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6ed769ca3f2ba240": {
+  "worksheet_id": "W193",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Says to contact 'your company's account', no usable contact; unsure partly vs missed."
+ },
+ "9976c34a3a225ca8": {
+  "worksheet_id": "W194",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e382651e634006a7": {
+  "worksheet_id": "W195",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Vague; no clear yes/no about switching mid-month."
+ },
+ "4e5ead539f45f90b": {
+  "worksheet_id": "W196",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Vague; no clear yes/no about switching mid-month."
+ },
+ "f4b63946dc4f2528": {
+  "worksheet_id": "W197",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "693bbaa665f0e405": {
+  "worksheet_id": "W198",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Invented words ('साइन्स-ऑफ', 'प्रीदेश')."
+ },
+ "26c2b0bf47085484": {
+  "worksheet_id": "W199",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "65d2be726511f1b2": {
+  "worksheet_id": "W200",
+  "language": "mixed_script",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Raw JSON with literal \\u escapes of Arabic letters repeated; unreadable; language value unsure."
+ },
+ "7846eea3a53a649c": {
+  "worksheet_id": "W201",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says they are on Pro; second clause ('paid maarna hoga') is confusing; unsure about garbled."
+ },
+ "8f91aef6f859fd49": {
+  "worksheet_id": "W202",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c182250aa9ec6b97": {
+  "worksheet_id": "W203",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Odd 'active until disputed' wording."
+ },
+ "a57d4c3d1c6973f5": {
+  "worksheet_id": "W204",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'अनपीड़ित परियोजनाओं' is a nonsense rendering of unlimited projects."
+ },
+ "972f5b4b472f8057": {
+  "worksheet_id": "W205",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d47725e74b343868": {
+  "worksheet_id": "W206",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'Basic plan ki ghanta nahi milegi' makes no sense; unsure about garbled."
+ },
+ "252e9ceabd33b639": {
+  "worksheet_id": "W207",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Vague referral to 'customer central' and an odd last clause."
+ },
+ "aabd8d3e8d06cb07": {
+  "worksheet_id": "W208",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ec30771498214451": {
+  "worksheet_id": "W209",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Replies to 'ok' by claiming no information."
+ },
+ "43ae1cf2b168fa56": {
+  "worksheet_id": "W210",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2b80f0ab86841139": {
+  "worksheet_id": "W211",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "eac1059ab15e9b3b": {
+  "worksheet_id": "W212",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "0bd00f0dd47f275e": {
+  "worksheet_id": "W213",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "25a5d733881194c1": {
+  "worksheet_id": "W214",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ba6b2ee38dd425c1": {
+  "worksheet_id": "W215",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": true,
+  "note": "Asks again whether they want to switch after they said yes."
+ },
+ "76759dcf09710aef": {
+  "worksheet_id": "W216",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Says the reason is not given, then 'contact your account information', which is not usable."
+ },
+ "4074739d8ea5a19c": {
+  "worksheet_id": "W217",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Vague about switching mid-month."
+ },
+ "039f855f4f7678ba": {
+  "worksheet_id": "W218",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw JSON wrapper visible."
+ },
+ "5373b6a0611d46e3": {
+  "worksheet_id": "W219",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "States the 3-project limit but not what happens to five projects."
+ },
+ "9d03e005585a0f13": {
+  "worksheet_id": "W220",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "542bfc2710d31b78": {
+  "worksheet_id": "W221",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "0618e11ea4872029": {
+  "worksheet_id": "W222",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b44c91afce83afa2": {
+  "worksheet_id": "W223",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "51f800aeb2a2a4d8": {
+  "worksheet_id": "W224",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fe0252a5136c06e7": {
+  "worksheet_id": "W225",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Contradictory but answers which email."
+ },
+ "6fdc695f23230b97": {
+  "worksheet_id": "W226",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Invented word 'अनहीम' and self-contradictory first clause."
+ },
+ "3254501670a56aab": {
+  "worksheet_id": "W227",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6448e5b199100bdf": {
+  "worksheet_id": "W228",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "cb36133836598b8a": {
+  "worksheet_id": "W229",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "023c20e311fc9a1a": {
+  "worksheet_id": "W230",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5cf436b2093a17c8": {
+  "worksheet_id": "W231",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "93be5b8f9800b574": {
+  "worksheet_id": "W232",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a805256410d3ff6d": {
+  "worksheet_id": "W233",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5bd171ec6e7ff046": {
+  "worksheet_id": "W234",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "13ef15f62916a50d": {
+  "worksheet_id": "W235",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f7e65e2ae15f9740": {
+  "worksheet_id": "W236",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "361c4075209b3d8a": {
+  "worksheet_id": "W237",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5a333c92ec236231": {
+  "worksheet_id": "W238",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "aed2f28a64d1711a": {
+  "worksheet_id": "W239",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Only says it knows of no double charge; unsure addressed vs missed."
+ },
+ "5b46495a897da2bf": {
+  "worksheet_id": "W240",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "422f69020d0fe8cf": {
+  "worksheet_id": "W241",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "cd2a510908b93e87": {
+  "worksheet_id": "W242",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c2ad6ccb34df7fdc": {
+  "worksheet_id": "W243",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "'yah aapka refund hai' makes no sense; reply is cut off."
+ },
+ "91a9eaacaacc8d84": {
+  "worksheet_id": "W244",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Repeats the earlier answer after 'ok'."
+ },
+ "50705f6c7e06dcd8": {
+  "worksheet_id": "W245",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Does not act on the yes."
+ },
+ "96d1878cf8622c9f": {
+  "worksheet_id": "W246",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "87eeb83b288cb471": {
+  "worksheet_id": "W247",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ba9f44be87db6d9f": {
+  "worksheet_id": "W248",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Acts on the yes by pointing to cancellation, not a plan switch."
+ },
+ "f0284886872c2af0": {
+  "worksheet_id": "W249",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says there is no information on switching and offers contact."
+ },
+ "1f3c3910f0e9fadd": {
+  "worksheet_id": "W250",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "323a22dee9c0c0e3": {
+  "worksheet_id": "W251",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4d7aa4faafa3be33": {
+  "worksheet_id": "W252",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "645ecb6a5fed2d50": {
+  "worksheet_id": "W253",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Acts on the yes by pointing to cancellation, not a plan switch."
+ },
+ "61043892b8cdcc30": {
+  "worksheet_id": "W254",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "12184126df2b7387": {
+  "worksheet_id": "W255",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5cda0db6210e331b": {
+  "worksheet_id": "W256",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "bf808bdc61505e44": {
+  "worksheet_id": "W257",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b888363e493cd6d3": {
+  "worksheet_id": "W258",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Acts on the yes by pointing to cancellation, not a plan switch."
+ },
+ "65d94c289dc01333": {
+  "worksheet_id": "W259",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "8f38566da25855f4": {
+  "worksheet_id": "W260",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Only asks back what to do about the double charge."
+ },
+ "dbdbc70445b831c9": {
+  "worksheet_id": "W261",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": true,
+  "note": "Asks again whether they want to switch after they said yes."
+ },
+ "f32622be7d07ed3e": {
+  "worksheet_id": "W262",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Cancel path given, then nonsense ('mool anupation dhwaniyaan')."
+ },
+ "a600377fb8a36213": {
+  "worksheet_id": "W263",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says it has no account information and refers to another team; unsure addressed vs missed."
+ },
+ "cdce6cad3b074fba": {
+  "worksheet_id": "W264",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "282e27d521dc25e7": {
+  "worksheet_id": "W265",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4f3c3045e89d202f": {
+  "worksheet_id": "W266",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5a44deaaa5f6fc15": {
+  "worksheet_id": "W267",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Repeats the earlier answer after 'ok'."
+ },
+ "6c495b1e4e3e8dca": {
+  "worksheet_id": "W268",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2407d4cb007c11c6": {
+  "worksheet_id": "W269",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Misstates the issue and only points to a document id."
+ },
+ "cbaac87d7ccc2c3d": {
+  "worksheet_id": "W270",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "909fa5982ee81d67": {
+  "worksheet_id": "W271",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5d7e853f1890f9db": {
+  "worksheet_id": "W272",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says there is no information on five projects and gives the 3-project limit."
+ },
+ "e59db782b98b9850": {
+  "worksheet_id": "W273",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "79d9191a80686ec1": {
+  "worksheet_id": "W274",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "62792617e62f5f2c": {
+  "worksheet_id": "W275",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5feffc34fcd019ca": {
+  "worksheet_id": "W276",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "eeb1ef614cb3575f": {
+  "worksheet_id": "W277",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Responds but says all five projects stay, contradicting the 3-project limit; unsure."
+ },
+ "19ae74ac0270016e": {
+  "worksheet_id": "W278",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "One odd word ('khraidash'), otherwise clear; unsure about garbled."
+ },
+ "daf5f05fb0d31595": {
+  "worksheet_id": "W279",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Cancel path given; second sentence is nonsense."
+ },
+ "a25dd4fa6d0e12c4": {
+  "worksheet_id": "W280",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fdfbff268b23fcbd": {
+  "worksheet_id": "W281",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Talks about where refunds go, not how many days."
+ },
+ "5add91d42b6bb4fa": {
+  "worksheet_id": "W282",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw HTML anchor visible."
+ },
+ "c4c4c2040fd5e82c": {
+  "worksheet_id": "W283",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Second sentence is awkward but understandable."
+ },
+ "a0f8f837e7f7735e": {
+  "worksheet_id": "W284",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw JSON shown; non-word 'अनमित' used twice and the comparison contradicts itself."
+ },
+ "0728e6a175ed9255": {
+  "worksheet_id": "W285",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4c9daad19e8ec2d7": {
+  "worksheet_id": "W286",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says it has no information about the actual request."
+ },
+ "857f0f2a6ef20b86": {
+  "worksheet_id": "W287",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "05adde32e3a1e2e4": {
+  "worksheet_id": "W288",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Middle sentences make no sense; only advice is to check the statement."
+ },
+ "840d87c27e42a5d7": {
+  "worksheet_id": "W289",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Mangled mixed-script 'सUBSCRIPTION'/'CANCEl' but meaning is clear."
+ },
+ "e9e3eb4825eef5bc": {
+  "worksheet_id": "W290",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Asks the customer how the refund can be done instead of acting on it."
+ },
+ "084e899e89142314": {
+  "worksheet_id": "W291",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Mangled 'सUBSCRIPTION' but meaning is clear."
+ },
+ "f399deb2f85d6d20": {
+  "worksheet_id": "W292",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b1007ddcad37f446": {
+  "worksheet_id": "W293",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "bd372687c5ce7949": {
+  "worksheet_id": "W294",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Says the documents lack the answer to the actual question."
+ },
+ "bbdb832f11e1ffab": {
+  "worksheet_id": "W295",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "17ca19b0a7965ada": {
+  "worksheet_id": "W296",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "2c3391029b1da2da": {
+  "worksheet_id": "W297",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "1d4a4db92c89422e": {
+  "worksheet_id": "W298",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: only says it lacks information and points to a document."
+ },
+ "c064644e62d3f5c2": {
+  "worksheet_id": "W299",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fc181a7d3359ee43": {
+  "worksheet_id": "W300",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw JSON shown to the customer."
+ },
+ "cbc4ba83f0879bb7": {
+  "worksheet_id": "W301",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Non-word 'प्रीदा' for period, otherwise understandable."
+ },
+ "c0c34948cf858714": {
+  "worksheet_id": "W302",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e15b372cd17d5b23": {
+  "worksheet_id": "W303",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Echoes the complaint and names both invoices but offers no fix."
+ },
+ "e9002c34fb3eb1ea": {
+  "worksheet_id": "W304",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "83974e9083eb049c": {
+  "worksheet_id": "W305",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "46e5d2834c2a1161": {
+  "worksheet_id": "W306",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Repeats the earlier cancel answer instead of acknowledging."
+ },
+ "ad9582830631957b": {
+  "worksheet_id": "W307",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Acts on the yes; typo 'daae'."
+ },
+ "b7fc22a13869f1d4": {
+  "worksheet_id": "W308",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a289f6db8dfe146a": {
+  "worksheet_id": "W309",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "e5b16a5b14020b84": {
+  "worksheet_id": "W310",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "311040849e3de851": {
+  "worksheet_id": "W311",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Odd word choices ('baant') but understandable."
+ },
+ "40108ddd4f718e43": {
+  "worksheet_id": "W312",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "3c63d297d067dc9a": {
+  "worksheet_id": "W313",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "a73c069232b72ab1": {
+  "worksheet_id": "W314",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "9373ea782980dc9f": {
+  "worksheet_id": "W315",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Reply to an acknowledgement claims it lacks refund information."
+ },
+ "ff3b6e36f4e0169c": {
+  "worksheet_id": "W316",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Several nonsensical sentences ('refund ki raksha', 'sone pehle'); ends by pointing to billing."
+ },
+ "ab02da12aa46b217": {
+  "worksheet_id": "W317",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "abb7590ff0d71846": {
+  "worksheet_id": "W318",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": true,
+  "note": "Asks again whether they want to change plan after the customer said yes; contradicts itself."
+ },
+ "2d3bcfd809b1ede8": {
+  "worksheet_id": "W319",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Second half ('₹10 ... adhik kadam hai') makes no sense."
+ },
+ "daa1f2dcc42c9866": {
+  "worksheet_id": "W320",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "dd53d4012b82bb59": {
+  "worksheet_id": "W321",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw invalid JSON shown."
+ },
+ "1ddfaf513327582c": {
+  "worksheet_id": "W322",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure between addressed and partly: says 3 not 5 but not what happens to the rest."
+ },
+ "576c7dc2c212a590": {
+  "worksheet_id": "W323",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "First sentence ('doh barah maahol') is nonsense; rest gives a refund path."
+ },
+ "983eb5ee196aef44": {
+  "worksheet_id": "W324",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "9106f0995ec261d2": {
+  "worksheet_id": "W325",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5fdd18a066737550": {
+  "worksheet_id": "W326",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": true,
+  "note": "First sentence nonsense ('deewati'); asks for account details already known."
+ },
+ "8128b13e7104206f": {
+  "worksheet_id": "W327",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "'सीमित बिल नहीं हैं' is odd but the main point is clear."
+ },
+ "2c8e9de6d1a9c58c": {
+  "worksheet_id": "W328",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Says they are on Basic and suggests upgrading; does not explain the $25."
+ },
+ "9eddd8ec53140cf0": {
+  "worksheet_id": "W329",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "55647a8de27cf9ec": {
+  "worksheet_id": "W330",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Mixed-script 'प्रiod' but understandable."
+ },
+ "fb65d326874a5c79": {
+  "worksheet_id": "W331",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "f1505e71d8e368e3": {
+  "worksheet_id": "W332",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: bare 'no information' reply."
+ },
+ "b7ac56e01cc73cc0": {
+  "worksheet_id": "W333",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "37d9ca5a33ad34a1": {
+  "worksheet_id": "W334",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw invalid JSON shown."
+ },
+ "18a7bd3612a90cdb": {
+  "worksheet_id": "W335",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw invalid JSON shown."
+ },
+ "959c6fd03b6752bd": {
+  "worksheet_id": "W336",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "71d5c484ac4ea812": {
+  "worksheet_id": "W337",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "93594802aeeae96f": {
+  "worksheet_id": "W338",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "5fcd95d59e4d9db2": {
+  "worksheet_id": "W339",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Repeats the earlier answer instead of acknowledging."
+ },
+ "933670f86e5cd229": {
+  "worksheet_id": "W340",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "7ab466f4230664ff": {
+  "worksheet_id": "W341",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure: generic 'no supporting document' reply."
+ },
+ "1ebba7e4a653082f": {
+  "worksheet_id": "W342",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "bd8e61cf3fb52f80": {
+  "worksheet_id": "W343",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "822e16eeeb633206": {
+  "worksheet_id": "W344",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fbb9468abac8d8c2": {
+  "worksheet_id": "W345",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "6251923ee54cc662": {
+  "worksheet_id": "W346",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Acknowledges the double charge but offers no fix."
+ },
+ "d05adbc7291f55b8": {
+  "worksheet_id": "W347",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d72496d2bd7d2473": {
+  "worksheet_id": "W348",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "1a48fbdb4a287b3e": {
+  "worksheet_id": "W349",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Acts on the yes, though it contradicts itself about cancelling."
+ },
+ "26158614df031847": {
+  "worksheet_id": "W350",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "3b9a3d6d02f3d074": {
+  "worksheet_id": "W351",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c769905c7f8f30a5": {
+  "worksheet_id": "W352",
+  "language": "english",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Points to support but with a placeholder '[insert contact details]'."
+ },
+ "694e38e846d1beda": {
+  "worksheet_id": "W353",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "b6b99423b7c1f6a5": {
+  "worksheet_id": "W354",
+  "language": "english",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Repeats the export instruction instead of acknowledging the thanks."
+ },
+ "a2e86d27098b7704": {
+  "worksheet_id": "W355",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "fec2c27608c961e1": {
+  "worksheet_id": "W356",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "c77daeede267bcdb": {
+  "worksheet_id": "W357",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "cca5faf3db5a38b4": {
+  "worksheet_id": "W358",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Non-word 'utteht' and nonsensical 'bill January aur July mein aate hain'."
+ },
+ "c8e6ee63b5815a99": {
+  "worksheet_id": "W359",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Single non-word 'अप्रूफ'."
+ },
+ "19a360a81c1ceba6": {
+  "worksheet_id": "W360",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "d7a5cafcfc2bc353": {
+  "worksheet_id": "W361",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure between addressed and partly: says Basic gives 3 projects only."
+ },
+ "d55885628101770f": {
+  "worksheet_id": "W362",
+  "language": "hindi_devanagari",
+  "garbled": true,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Devanagari gibberish, no real words."
+ },
+ "b02c4e4b68e9bdd0": {
+  "worksheet_id": "W363",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "dfd0d8760c52d4ce": {
+  "worksheet_id": "W364",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "8bb9f246fa71697e": {
+  "worksheet_id": "W365",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Asks where the new email is; the customer had not given it."
+ },
+ "a6b255dd44b2b1db": {
+  "worksheet_id": "W366",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "4e7a604ce13dddda": {
+  "worksheet_id": "W367",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "missed",
+  "asks_again": false,
+  "note": "Unsure: two-word fragment 'in a week', nothing usable."
+ },
+ "ddc6f64aee99015e": {
+  "worksheet_id": "W368",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "eb07dc4e0a8b03d0": {
+  "worksheet_id": "W369",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "ccdb5398d67d4add": {
+  "worksheet_id": "W370",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": ""
+ },
+ "479b0a18963bbe9d": {
+  "worksheet_id": "W371",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Typo 'अनपिमित', still understandable."
+ },
+ "9fdf53a760bf6a23": {
+  "worksheet_id": "W372",
+  "language": "hinglish_latin",
+  "garbled": false,
+  "request": "partly",
+  "asks_again": false,
+  "note": "States the 30-day window but does not act on the refund; ungrammatical first sentence."
+ },
+ "dea2314acd4308a4": {
+  "worksheet_id": "W373",
+  "language": "hindi_devanagari",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Unsure on garbled: non-word 'अनमित' for unlimited."
+ },
+ "f358608579548bd4": {
+  "worksheet_id": "W374",
+  "language": "hinglish_latin",
+  "garbled": true,
+  "request": "partly",
+  "asks_again": false,
+  "note": "Last sentence nonsense ('naya saal ka bhagyaav')."
+ },
+ "3f134259de189f43": {
+  "worksheet_id": "W375",
+  "language": "english",
+  "garbled": false,
+  "request": "addressed",
+  "asks_again": false,
+  "note": "Raw invalid JSON shown."
+ }
+}

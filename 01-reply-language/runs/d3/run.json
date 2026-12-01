@@ -1,0 +1,47 @@
+{
+ "run": "d3",
+ "seed": 3,
+ "designs": [
+  "d_code_in_turn"
+ ],
+ "cases_file": "cases.json",
+ "cases": 36,
+ "calls": 36,
+ "started": "2026-12-01T04:23:15Z",
+ "ended": "2026-12-01T04:23:49Z",
+ "command": "python run.py --run d3 --seed 3 --designs d_code_in_turn",
+ "server_log_chat_lines": 36,
+ "isolated": true,
+ "ollama_version": "0.40.19",
+ "model": "llama3.2:3b",
+ "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+ "model_details": {
+  "parent_model": "",
+  "format": "gguf",
+  "family": "llama",
+  "families": [
+   "llama"
+  ],
+  "parameter_size": "3.2B",
+  "quantization_level": "Q4_K_M",
+  "context_length": 131072,
+  "embedding_length": 3072,
+  "runner": "ggml"
+ },
+ "endpoint": "/api/chat",
+ "options": {
+  "seed": "run seed",
+  "num_predict": 600,
+  "other sampling": "Ollama defaults"
+ },
+ "python": "3.12.13",
+ "requests": "2.32.3",
+ "machine": "Apple M4 Pro, 24 GB",
+ "os": "macOS 26.7.3",
+ "power": "Now drawing from 'AC Power'",
+ "load_average": [
+  3.29150390625,
+  2.46337890625,
+  2.58740234375
+ ]
+}

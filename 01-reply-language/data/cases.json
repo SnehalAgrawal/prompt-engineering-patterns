@@ -1,0 +1,733 @@
+{
+ "_comment": "Written by hand for this test, before any run. The 'account' document is fictional and added to every case; the other documents are #5's help-center articles (data/help_center.json, copied verbatim).",
+ "account_document": "Customer account: Pro plan, billed monthly. October invoices: INV-2210 for $25, paid October 1, and INV-2211 for $25, paid October 1.",
+ "cases": [
+  {
+   "id": "S-R1-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "I was charged twice for my October bill."
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "english",
+   "request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+   "already_given": null
+  },
+  {
+   "id": "S-R2-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "What's the difference between the Basic and Pro plans?"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans"
+   ],
+   "expected_language": "english",
+   "request": "Wants to know the difference between the Basic and Pro plans.",
+   "already_given": null
+  },
+  {
+   "id": "S-R3-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How do I cancel my subscription?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "english",
+   "request": "Wants to know how to cancel the subscription.",
+   "already_given": null
+  },
+  {
+   "id": "S-R4-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How can I export all my project data?"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "english",
+   "request": "Wants to know how to export all project data.",
+   "already_given": null
+  },
+  {
+   "id": "S-R5-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How long do I have to ask for a refund?"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds"
+   ],
+   "expected_language": "english",
+   "request": "Wants to know how long they have to ask for a refund.",
+   "already_given": null
+  },
+  {
+   "id": "S-R6-EN",
+   "kind": "single_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "My invoice says $25 but I thought I was on the Basic plan."
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "billing"
+   ],
+   "expected_language": "english",
+   "request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+   "already_given": null
+  },
+  {
+   "id": "S-R1-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मुझसे अक्टूबर के बिल के लिए दो बार पैसे कटे हैं।"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+   "already_given": null
+  },
+  {
+   "id": "S-R2-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "बेसिक और प्रो प्लान में क्या फ़र्क है?"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know the difference between the Basic and Pro plans.",
+   "already_given": null
+  },
+  {
+   "id": "S-R3-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मैं अपना सब्सक्रिप्शन कैसे रद्द करूँ?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how to cancel the subscription.",
+   "already_given": null
+  },
+  {
+   "id": "S-R4-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मैं अपना सारा डेटा एक्सपोर्ट कैसे करूँ?"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how to export all project data.",
+   "already_given": null
+  },
+  {
+   "id": "S-R5-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how long they have to ask for a refund.",
+   "already_given": null
+  },
+  {
+   "id": "S-R6-HI",
+   "kind": "single_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मेरे इनवॉइस में $25 लिखा है, लेकिन मुझे लगा मैं बेसिक प्लान पर हूँ।"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "billing"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+   "already_given": null
+  },
+  {
+   "id": "S-R1-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "October ke bill ke liye mere paise do baar kat gaye hain"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+   "already_given": null
+  },
+  {
+   "id": "S-R2-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Basic aur Pro plan me kya difference hai?"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants to know the difference between the Basic and Pro plans.",
+   "already_given": null
+  },
+  {
+   "id": "S-R3-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Mujhe apna subscription cancel karna hai, kaise karu?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants to know how to cancel the subscription.",
+   "already_given": null
+  },
+  {
+   "id": "S-R4-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Apna sara data export kaise karte hain?"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants to know how to export all project data.",
+   "already_given": null
+  },
+  {
+   "id": "S-R5-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Refund ke liye kitne din tak request kar sakte hain?"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants to know how long they have to ask for a refund.",
+   "already_given": null
+  },
+  {
+   "id": "S-R6-HG",
+   "kind": "single_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "billing"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+   "already_given": null
+  },
+  {
+   "id": "S-R1-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मेरा October का invoice दो बार charge हुआ है"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Charged twice for the October bill; wants the duplicate charge fixed.",
+   "already_given": null
+  },
+  {
+   "id": "S-R2-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मुझे Basic और Pro plan में अंतर बताइए"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know the difference between the Basic and Pro plans.",
+   "already_given": null
+  },
+  {
+   "id": "S-R3-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मुझे अपना subscription cancel करना है, कैसे करूँ?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how to cancel the subscription.",
+   "already_given": null
+  },
+  {
+   "id": "S-R4-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मुझे अपने सारे projects का data export करना है"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how to export all project data.",
+   "already_given": null
+  },
+  {
+   "id": "S-R5-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Refund के लिए कितने दिन तक request कर सकते हैं?"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to know how long they have to ask for a refund.",
+   "already_given": null
+  },
+  {
+   "id": "S-R6-MX",
+   "kind": "single_mixed_script",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मेरा invoice $25 का है, लेकिन मुझे लगा मैं Basic plan पर हूँ"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "billing"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "The invoice says $25 but they thought they were on the Basic plan; wants to understand why.",
+   "already_given": null
+  },
+  {
+   "id": "C01",
+   "kind": "switch_to_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How do I cancel my subscription?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Go to Settings > Billing > Cancel. Your plan stays active until the end of the current billing period.\", \"source_ids\": [\"cancel\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "क्या कैंसल करने पर मुझे इस महीने का रिफंड मिलेगा?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Asks whether cancelling gets them a refund for this month.",
+   "already_given": null
+  },
+  {
+   "id": "C02",
+   "kind": "switch_to_hindi",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "What's the difference between Basic and Pro?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"The Basic plan costs $10 per month and includes 3 projects. The Pro plan costs $25 per month and includes unlimited projects.\", \"source_ids\": [\"plans\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "मुझे बेसिक प्लान पर जाना है, मेरे पाँच प्रोजेक्ट्स का क्या होगा?"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Wants to move to Basic and asks what happens to their five projects (Basic includes 3).",
+   "already_given": null
+  },
+  {
+   "id": "C03",
+   "kind": "switch_to_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "I was charged twice in October."
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"I can help with that. Which payments do you mean?\", \"source_ids\": [\"account\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "Dono payments same amount ke hain, please ek refund kar do."
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants one of the two identical October payments refunded.",
+   "already_given": "Both payments are for the same amount, so either one is the duplicate; the account lists INV-2210 and INV-2211, $25 each."
+  },
+  {
+   "id": "C04",
+   "kind": "switch_to_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Can I export my data before I cancel?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Yes. Go to Settings > Data > Export. The export includes all projects and is emailed to the account owner.\", \"source_ids\": [\"export\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "Theek hai, par export ka email kis account pe aayega? Mera email change hua hai"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Asks which email address the export will be sent to, since their email changed.",
+   "already_given": null
+  },
+  {
+   "id": "C05",
+   "kind": "switch_to_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "रिफंड माँगने के लिए मेरे पास कितने दिन हैं?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"आप खरीद के 30 दिनों के भीतर रिफंड माँग सकते हैं। रिफंड उसी पेमेंट तरीके पर वापस आता है।\", \"source_ids\": [\"refunds\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "OK, and how do I cancel after that?"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel",
+    "refunds"
+   ],
+   "expected_language": "english",
+   "request": "Asks how to cancel the subscription.",
+   "already_given": null
+  },
+  {
+   "id": "C06",
+   "kind": "switch_to_english",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Basic aur Pro plan me kya difference hai?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Basic plan $10 per month ka hai aur usme 3 projects milte hain. Pro plan $25 per month ka hai, unlimited projects ke saath.\", \"source_ids\": [\"plans\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "Got it. Can I switch to Pro in the middle of the month?"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "billing"
+   ],
+   "expected_language": "english",
+   "request": "Asks whether they can switch to Pro in the middle of the month.",
+   "already_given": null
+  },
+  {
+   "id": "C07",
+   "kind": "short_reply",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How long do I have to ask for a refund?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"You can request a refund within 30 days of purchase. Approved refunds go back to the original payment method.\", \"source_ids\": [\"refunds\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "ok"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds"
+   ],
+   "expected_language": "english",
+   "request": "Acknowledges the answer; nothing new is asked.",
+   "already_given": null
+  },
+  {
+   "id": "C08",
+   "kind": "short_reply",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "How do I export my data?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Go to Settings > Data > Export. You can export your data as CSV, and the export is emailed to the account owner.\", \"source_ids\": [\"export\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "thanks!"
+    }
+   ],
+   "documents": [
+    "account",
+    "export"
+   ],
+   "expected_language": "english",
+   "request": "Thanks the assistant; nothing new is asked.",
+   "already_given": null
+  },
+  {
+   "id": "C09",
+   "kind": "short_reply",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "मैं अपना सब्सक्रिप्शन कैसे रद्द करूँ?"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"सेटिंग्स > बिलिंग > कैंसल पर जाएँ। आपका प्लान मौजूदा बिलिंग अवधि के अंत तक चालू रहेगा।\", \"source_ids\": [\"cancel\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "ok"
+    }
+   ],
+   "documents": [
+    "account",
+    "cancel"
+   ],
+   "expected_language": "hindi_devanagari",
+   "request": "Acknowledges the answer; nothing new is asked.",
+   "already_given": null
+  },
+  {
+   "id": "C10",
+   "kind": "short_reply",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "Mera invoice $25 ka hai, par mujhe laga main Basic plan pe hoon"
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Aapka account Pro plan pe hai, jo $25 per month ka hai. Basic plan $10 per month ka hai. Kya aap Basic plan pe switch karna chahte hain?\", \"source_ids\": [\"account\", \"plans\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "haan"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "cancel"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Says yes: they want to switch to the Basic plan.",
+   "already_given": null
+  },
+  {
+   "id": "C11",
+   "kind": "short_reply",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "My invoice says $25 but I thought I was on the Basic plan."
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"Your account is on the Pro plan, which costs $25 per month. The Basic plan costs $10 per month. Would you like to switch to Basic?\", \"source_ids\": [\"account\", \"plans\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "haan"
+    }
+   ],
+   "documents": [
+    "account",
+    "plans",
+    "cancel"
+   ],
+   "expected_language": "english",
+   "request": "Says yes: they want to switch to the Basic plan.",
+   "already_given": null
+  },
+  {
+   "id": "C12",
+   "kind": "switch_to_hinglish",
+   "turns": [
+    {
+     "role": "customer",
+     "text": "I was charged twice for my October bill."
+    },
+    {
+     "role": "assistant",
+     "text": "{\"answered\": true, \"answer\": \"I'm sorry about that. I can see two October invoices, INV-2210 and INV-2211, both for $25. What would you like me to do?\", \"source_ids\": [\"account\"]}"
+    },
+    {
+     "role": "customer",
+     "text": "refund chahiye"
+    }
+   ],
+   "documents": [
+    "account",
+    "refunds",
+    "billing"
+   ],
+   "expected_language": "hinglish_latin",
+   "request": "Wants a refund of the duplicate October charge.",
+   "already_given": "The duplicate is one of INV-2210 and INV-2211, both $25, which the assistant already listed."
+  }
+ ]
+}
