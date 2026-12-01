@@ -4,8 +4,8 @@ Recorded runs behind the Prompt Problems cards on snehalagrawal.com ([Writing ·
 
 | # | Symptom | Folder | Card |
 |---|---|---|---|
-| 01 | It replies in the wrong language | [`01-reply-language`](01-reply-language/) | [Card 01 ↗](https://snehalagrawal.com/prompt-problems/replies-in-the-wrong-language/) |
-| 02 | The user switches language mid-sentence | [`01-reply-language`](01-reply-language/) (same runs) | [Card 02 ↗](https://snehalagrawal.com/prompt-problems/user-switches-language-mid-sentence/) |
+| 01 | It replies in the wrong language | [`01-reply-language`](01-reply-language/) | [Card 01](https://snehalagrawal.com/prompt-problems/replies-in-the-wrong-language/) |
+| 02 | The user switches language mid-sentence | [`01-reply-language`](01-reply-language/) (same runs) | [Card 02](https://snehalagrawal.com/prompt-problems/user-switches-language-mid-sentence/) |
 
 Folders are numbered by the first card they serve, so the numbers match the site. Cards whose point is about code use a hand-written example and have no folder here; the [index](https://snehalagrawal.com/writing/prompt-engineering/) lists all of them.
 
